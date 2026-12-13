@@ -7,6 +7,26 @@
 <meta name="description" content="A private vault of 699 collected comics — CGC-graded keys, signature series, and unsorted finds.">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="fan.css">
+<style>
+/* Bios menu */
+.bios-wrap{position:relative;display:inline-block;margin:0 10px}
+.bios-btn{font:600 13px/1 Georgia,serif;letter-spacing:.06em;text-transform:uppercase;color:#f3ead2;background:transparent;border:1px solid #e8b83a;border-radius:3px;padding:9px 14px;cursor:pointer}
+.bios-btn:hover,.bios-btn[aria-expanded="true"]{background:#e8b83a22}
+.bios-btn:focus-visible,.bios-menu button:focus-visible,.bios-close:focus-visible,.bios-go:focus-visible{outline:2px solid #e8b83a;outline-offset:2px}
+.bios-menu{display:none;position:absolute;left:0;top:calc(100% + 6px);max-height:60vh;overflow:auto;z-index:60;min-width:190px;margin:0;padding:6px 0;list-style:none;background:#1b1712;border:1px solid #e8b83a;border-radius:4px;box-shadow:0 10px 28px #000a}
+.bios-menu.open{display:block}
+.bios-menu button{display:block;width:100%;text-align:left;font:15px/1.2 Georgia,serif;color:#f3ead2;background:none;border:0;padding:10px 16px;cursor:pointer}
+.bios-menu button:hover{background:#e8b83a22;color:#fff}
+.bios-modal{display:none;position:fixed;inset:0;z-index:100;background:#000c;align-items:center;justify-content:center;padding:16px}
+.bios-modal.open{display:flex}
+.bios-card{position:relative;max-width:520px;width:100%;max-height:88vh;overflow:auto;background:#1b1712;color:#f3ead2;border:1px solid #e8b83a;border-radius:6px;padding:26px 26px 22px;font-family:Georgia,serif;box-shadow:0 16px 48px #000}
+.bios-card h2{margin:0 0 2px;font-size:26px;color:#fff}
+.bios-years{font-size:13px;letter-spacing:.08em;color:#e8b83a;margin-bottom:14px}
+.bios-card p{margin:0 0 12px;font-size:15.5px;line-height:1.55}
+.bios-close{position:absolute;top:10px;right:12px;background:none;border:0;color:#f3ead2;font:13px Georgia,serif;letter-spacing:.08em;cursor:pointer;padding:6px}
+.bios-go{margin-top:6px;font:600 13px Georgia,serif;letter-spacing:.05em;color:#1b1712;background:#e8b83a;border:0;border-radius:3px;padding:10px 14px;cursor:pointer}
+@media(max-width:560px){.bios-wrap{margin:8px 0}}
+</style>
 </head>
 <body>
 
@@ -92,6 +112,10 @@
       <option value="title-asc">Title, A–Z</option>
     </select>
   </div>
+  <div class="bios-wrap" id="bios-wrap">
+    <button type="button" class="bios-btn" id="bios-btn" aria-haspopup="true" aria-expanded="false" aria-controls="bios-menu">Bios &#9662;</button>
+    <ul class="bios-menu" id="bios-menu" role="menu"></ul>
+  </div>
   <div class="result-count" id="result-count"></div>
 </div>
 
@@ -107,6 +131,111 @@
   <span>Synced live from Cloudinary · updates automatically</span>
   <span>Click any cover to open the full plate</span>
 </footer>
+
+<div class="bios-modal" id="bios-modal" role="dialog" aria-modal="true" aria-labelledby="bios-name">
+  <div class="bios-card">
+    <button type="button" class="bios-close" id="bios-close" aria-label="Close">CLOSE &#10005;</button>
+    <h2 id="bios-name"></h2>
+    <div class="bios-years" id="bios-years"></div>
+    <div id="bios-text"></div>
+    <button type="button" class="bios-go" id="bios-go" style="display:none">Show the Stan Lee signed books</button>
+  </div>
+</div>
+<script>
+(function(){
+  var BIOS={
+    "todd-mcfarlane":{n:"Todd McFarlane",y:"Born 1961",p:[
+      "Todd McFarlane rose to fame as a Marvel artist in the late 1980s, drawing Incredible Hulk and then Amazing Spider-Man.",
+      "With writer David Michelinie he co-created Venom, whose first full appearance is in Amazing Spider-Man #300, and he went on to write and draw Spider-Man.",
+      "In 1992 he left Marvel to co-found Image Comics, where he created Spawn."]},
+    "marv-wolfman":{n:"Marv Wolfman",y:"Born 1946",p:[
+      "Marv Wolfman was a writer and editor at both Marvel and DC, and served as Marvel\u2019s editor-in-chief in the mid-1970s.",
+      "At Marvel he co-created Blade in Tomb of Dracula, and Bullseye, who first appeared in Daredevil #131.",
+      "At DC he co-created The New Teen Titans with George P\u00e9rez and wrote Crisis on Infinite Earths."]},
+    "gerry-conway":{n:"Gerry Conway",y:"Born 1952",p:[
+      "Gerry Conway became one of Marvel\u2019s youngest regular writers and took over Amazing Spider-Man in the early 1970s.",
+      "He wrote Amazing Spider-Man #121, the death of Gwen Stacy, and co-created the Punisher and the Jackal in Amazing Spider-Man #129.",
+      "He also co-created Firestorm at DC and wrote Thor, Avengers and Justice League."]},
+    "al-milgrom":{n:"Al Milgrom",y:"Born 1950",p:[
+      "Al Milgrom has been a Marvel artist, inker, writer and editor since the 1970s.",
+      "He penciled Secret Wars II in 1985 and later wrote and drew Avengers West Coast.",
+      "His editing and inking credits run across many Marvel titles of the Bronze Age and 1980s."]},
+    "jim-starlin":{n:"Jim Starlin",y:"Born 1949",p:[
+      "Jim Starlin is a writer and artist best known for his cosmic stories at Marvel in the 1970s.",
+      "He created Thanos and Drax the Destroyer, who first appeared in Iron Man #55, and wrote Captain Marvel and Warlock.",
+      "He later wrote Infinity Gauntlet and, at DC, Batman stories including A Death in the Family."]},
+    "frank-miller":{n:"Frank Miller",y:"Born 1957",p:[
+      "Frank Miller began at Marvel in the late 1970s and took over Daredevil, introducing the ninja assassin Elektra.",
+      "He wrote and drew Batman: The Dark Knight Returns, a landmark of the 1980s, and later created Sin City and 300.",
+      "His Daredevil run, including Born Again with David Mazzucchelli, is still widely regarded as a high point of the character."]},
+    "jim-lee":{n:"Jim Lee",y:"Born 1964",p:[
+      "Jim Lee became one of the biggest artists of the early 1990s on Uncanny X-Men and then X-Men #1 in 1991, written with Chris Claremont.",
+      "He co-founded Image Comics in 1992, creating WildC.A.T.s and later running the Wildstorm imprint.",
+      "At DC he drew Batman: Hush and went on to become a senior executive at the company."]},
+    "chris-claremont":{n:"Chris Claremont",y:"Born 1950",p:[
+      "Chris Claremont wrote Uncanny X-Men from 1975 to 1991, one of the longest runs on a Marvel title, turning a cancelled series into Marvel\u2019s biggest franchise.",
+      "With artists including John Byrne and Dave Cockrum he wrote the Dark Phoenix Saga and Days of Future Past, and helped create Kitty Pryde, Rogue and Mystique.",
+      "He also co-created The New Mutants and wrote Excalibur."]},
+    "stan-lee":{n:"Stan Lee",y:"1922 \u2013 2018",p:[
+      "Born Stanley Martin Lieber in New York City, Stan Lee joined Marvel\u2019s predecessor, Timely Comics, as a teenager and went on to lead the company as editor, writer and publisher.",
+      "In the early 1960s he worked with artists including Jack Kirby and Steve Ditko to co-create the Fantastic Four, Spider-Man, the Hulk, the X-Men, Iron Man, Thor, Daredevil and Doctor Strange, and built the shared Marvel universe around them.",
+      "Known for the sign-off \u201cExcelsior!\u201d and for his cameo appearances in Marvel films, he remained the public face of Marvel for the rest of his life."],go:true},
+    "john-romita":{n:"John Romita Sr.",y:"1930 \u2013 2023",p:[
+      "John Romita Sr. took over Amazing Spider-Man from Steve Ditko with issue #39 and defined the look of the series for a generation.",
+      "He drew the first full-face appearance of Mary Jane Watson, the debut of the Kingpin, and designed the look of the Punisher and Wolverine.",
+      "He later served as Marvel\u2019s art director, shaping the house style of the 1970s."]},
+    "joe-sinnott":{n:"Joe Sinnott",y:"1926 \u2013 2020",p:[
+      "Joe Sinnott was one of Marvel\u2019s best-known inkers, famous for his polished finishes over other artists\u2019 pencils.",
+      "He began inking Jack Kirby on Fantastic Four with issue #44 and became the series\u2019 defining inker, returning to it on and off for decades.",
+      "He also worked on Thor, Avengers and many other Marvel titles across a long career."]},
+    "roy-thomas":{n:"Roy Thomas",y:"Born 1940",p:[
+      "Roy Thomas was a Stan Lee protege who became one of Marvel\u2019s key writers in the late 1960s and 1970s, and succeeded Lee as editor-in-chief in 1972.",
+      "He wrote Avengers and X-Men, co-created characters including Ultron and the Vision, and launched Marvel\u2019s Conan the Barbarian comics.",
+      "A lifelong fan, he also edited the comics-history magazine Alter Ego."]},
+    "larry-lieber":{n:"Larry Lieber",y:"Born 1931",p:[
+      "Larry Lieber is Stan Lee\u2019s younger brother and a longtime Marvel writer and artist.",
+      "In the early 1960s he scripted the first stories of Thor and Iron Man from plots by his brother, and later wrote and drew the Rawhide Kid.",
+      "He also drew the Amazing Spider-Man newspaper strip for many years."]},
+    "jim-shooter":{n:"Jim Shooter",y:"1951 \u2013 2025",p:[
+      "Jim Shooter began writing for DC as a teenager, scripting Legion of Super-Heroes stories, and later wrote Avengers for Marvel.",
+      "As Marvel\u2019s editor-in-chief from 1978 to 1987 he oversaw the company\u2019s expansion and conceived the Marvel Super Heroes Secret Wars series.",
+      "He later founded Valiant Comics and went on to lead other publishers."]}
+  };
+  Object.keys(BIOS).sort(function(a,b){return BIOS[a].n.localeCompare(BIOS[b].n);}).forEach(function(k){
+    var li=document.createElement("li"),bt=document.createElement("button");
+    li.setAttribute("role","none");bt.type="button";bt.setAttribute("role","menuitem");bt.setAttribute("data-bio",k);bt.textContent=BIOS[k].n.replace(" Sr.","");
+    li.appendChild(bt);document.getElementById("bios-menu").appendChild(li);
+  });
+  var btn=document.getElementById("bios-btn"),menu=document.getElementById("bios-menu"),wrap=document.getElementById("bios-wrap"),
+      modal=document.getElementById("bios-modal"),go=document.getElementById("bios-go"),last=null;
+  function closeMenu(){menu.classList.remove("open");btn.setAttribute("aria-expanded","false");}
+  function openBio(k){
+    var b=BIOS[k];if(!b)return;
+    document.getElementById("bios-name").textContent=b.n;
+    document.getElementById("bios-years").textContent=b.y;
+    var t=document.getElementById("bios-text");t.textContent="";
+    b.p.forEach(function(x){var p=document.createElement("p");p.textContent=x;t.appendChild(p);});
+    go.style.display=b.go?"inline-block":"none";
+    modal.classList.add("open");last=btn;
+    document.getElementById("bios-close").focus();
+  }
+  function closeModal(){modal.classList.remove("open");if(last)last.focus();}
+  btn.addEventListener("click",function(e){e.stopPropagation();var o=menu.classList.toggle("open");btn.setAttribute("aria-expanded",o?"true":"false");
+    menu.style.left="0";menu.style.right="auto";
+    if(o){var r=menu.getBoundingClientRect();if(r.right>window.innerWidth-8){menu.style.left="auto";menu.style.right="0";}}});
+  menu.addEventListener("click",function(e){var b=e.target.closest("button[data-bio]");if(!b)return;closeMenu();openBio(b.getAttribute("data-bio"));});
+  document.addEventListener("click",function(e){if(!wrap.contains(e.target))closeMenu();});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"){closeMenu();if(modal.classList.contains("open"))closeModal();}});
+  modal.addEventListener("click",function(e){if(e.target===modal)closeModal();});
+  document.getElementById("bios-close").addEventListener("click",closeModal);
+  go.addEventListener("click",function(){
+    var s=document.getElementById("search");
+    if(s){s.value="Stan Lee";s.dispatchEvent(new Event("input",{bubbles:true}));}
+    closeModal();
+    var g=document.getElementById("grid");if(g)g.scrollIntoView({behavior:"smooth",block:"start"});
+  });
+})();
+</script>
 
 <div class="lightbox" id="lightbox">
   <button class="lightbox-close" id="lb-close">CLOSE ✕</button>
