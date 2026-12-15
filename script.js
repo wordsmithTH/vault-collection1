@@ -225,6 +225,7 @@
     if (ov.ss != null) c.ss = ov.ss;
     if (ov.ssCount != null) c.ssCount = ov.ssCount;
     if (ov.stan) c.stan = true;
+    if (ov.signers && ov.signers.length) c.signers = ov.signers;
     if (ov.cert) { c.cert = ov.cert; c.certType = ov.certType || 'CGC'; }
   }
 
@@ -317,7 +318,7 @@
 
     var matches = state.all.filter(function (c) {
       if (!q) return true;
-      var hay = (c.title || '') + ' ' + c.series + ' ' + c.no + ' ' + (c.grade || '') + (c.stan ? ' stan lee signed' : '') + (c.cert ? ' ' + c.cert : '');
+      var hay = (c.title || '') + ' ' + c.series + ' ' + c.no + ' ' + (c.grade || '') + (c.stan ? ' stan lee signed' : '') + (c.signers ? ' signed by ' + c.signers.join(' ') : '') + (c.cert ? ' ' + c.cert : '');
       return hay.toLowerCase().indexOf(q) !== -1;
     });
 
@@ -499,6 +500,12 @@
       els.lbTags.appendChild(s);
     }
     if (c.stan) els.lbTags.appendChild(stanBadge());
+    if (c.signers) {
+      var sg = document.createElement('span');
+      sg.className = 'sig';
+      sg.textContent = 'Signed: ' + c.signers.join(', ');
+      els.lbTags.appendChild(sg);
+    }
     if (c.cert) {
       var cl = document.createElement(c.certType === 'CGC' ? 'a' : 'span');
       cl.className = 'cert-link' + (c.certType === 'CGC' ? '' : ' cert-plain');

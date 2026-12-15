@@ -3,11 +3,28 @@
     "series": "Various Marvel titles",
     "title": "Marvel Swimsuit Special 1 Newsstand edition",
     "issue": 15,
-    "cert": "3966046001"
+    "cert": "3966046001",
+    "signers": [
+      "Michael Golden",
+      "Jae Lee",
+      "Rick Leonardi",
+      "Howard Mackie",
+      "Kevin Nowlan",
+      "Tom Palmer",
+      "Whilce Portacio",
+      "Walt Simonson",
+      "Joe Sinnott",
+      "Brian Stelfreeze",
+      "Scott Williams",
+      "Mike Zeck"
+    ]
   },
   "1649607657738_oltujx": {
     "title": "Avengers 92",
-    "cert": "1120149001"
+    "cert": "1120149001",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1649607759795_nadedg": {
     "title": "Giant-Size Super-Stars 1",
@@ -27,12 +44,21 @@
   },
   "1649609214264_rcyn7m": {
     "title": "Captain America 217",
-    "cert": "3840683001"
+    "cert": "3840683001",
+    "signers": [
+      "Jim Shooter",
+      "Roy Thomas"
+    ]
   },
   "1649609347485_d795zv": {
     "series": "X-Men",
     "title": "X-Men 132",
-    "cert": "2493801012"
+    "cert": "2493801012",
+    "signers": [
+      "Chris Claremont",
+      "Jim Salicrup",
+      "Jim Shooter"
+    ]
   },
   "1649609955319_jqlsmx": {
     "title": "Captain America 217",
@@ -42,45 +68,80 @@
     "series": "DC titles / Batman",
     "title": "Batman: Dark Knight III 1 1:500 Jim Lee variant",
     "cert": "1577137002",
-    "issue": 9
+    "issue": 9,
+    "signers": [
+      "Brian Azzarello",
+      "Klaus Janson",
+      "Andy Kubert",
+      "Jim Lee",
+      "Frank Miller"
+    ]
   },
   "1653496482403_r0laem": {
     "title": "Daredevil 174",
-    "cert": "2536847004"
+    "cert": "2536847004",
+    "signers": [
+      "Klaus Janson",
+      "Frank Miller"
+    ]
   },
   "1653496546495_gfbhno": {
     "series": "Misc titles",
     "title": "Coyote 11",
     "issue": 1,
-    "cert": "2493693001"
+    "cert": "2493693001",
+    "signers": [
+      "Todd McFarlane"
+    ]
   },
   "1653496566549_lk3fpb": {
     "series": "Various Marvel titles",
     "title": "Cat 1",
     "issue": 8,
-    "cert": "1429655003"
+    "cert": "1429655003",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1653496585287_egyekb": {
     "title": "Captain America 25 (v5)",
     "series": "Captain America",
     "issue": 1001,
-    "cert": "0795986056"
+    "cert": "0795986056",
+    "signers": [
+      "Joe Simon"
+    ]
   },
   "1653500235038_nl9fmr": {
     "title": "Avengers Annual 10",
-    "cert": "1429656007"
+    "cert": "1429656007",
+    "signers": [
+      "Chris Claremont",
+      "Michael Golden",
+      "Al Milgrom"
+    ]
   },
   "1653500273209_el5x07": {
     "title": "Avengers Annual 7",
-    "cert": "1429656006"
+    "cert": "1429656006",
+    "signers": [
+      "Jim Starlin"
+    ]
   },
   "1653500292715_s18o1c": {
     "title": "Avengers 144",
-    "cert": "2502773003"
+    "cert": "2502773003",
+    "signers": [
+      "George Perez",
+      "Marv Wolfman"
+    ]
   },
   "1653500311017_ujdc7u": {
     "title": "Avengers 112",
-    "cert": "2502773002"
+    "cert": "2502773002",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1654186418201_q9rgjs": {
     "series": "X-Men",
@@ -124,17 +185,29 @@
   "1657106350009_fshm5f": {
     "series": "Sub-Mariner",
     "title": "Sub-Mariner 1",
-    "cert": "1429655005"
+    "cert": "1429655005",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1657106394290_fh67qk": {
     "series": "Marvel Premiere",
     "title": "Marvel Premiere 44",
-    "cert": "2548362014"
+    "cert": "2548362014",
+    "signers": [
+      "Keith Giffen",
+      "Rudy Nebres"
+    ]
   },
   "1657106460479_ijdip0": {
     "title": "Iron Man 55",
     "stan": true,
-    "cert": "2536846001"
+    "cert": "2536846001",
+    "signers": [
+      "Joe Sinnott",
+      "Jim Starlin",
+      "Roy Thomas"
+    ]
   },
   "1657106571829_zxfk5d": {
     "title": "Fantastic Four 7",
@@ -144,13 +217,21 @@
   "1657106617808_xpzsg5": {
     "series": "Deadly Hands of Kung Fu",
     "title": "Deadly Hands of Kung Fu 22",
-    "cert": "2502730006"
+    "cert": "2502730006",
+    "signers": [
+      "Chris Claremont",
+      "Rudy Nebres"
+    ]
   },
   "1657106813616_nv6nny": {
     "series": "DC titles / Batman",
     "title": "Batman 200",
     "cert": "1604520010",
-    "issue": 1
+    "issue": 1,
+    "signers": [
+      "Neal Adams",
+      "Joe Giella"
+    ]
   },
   "1657106836265_srfhkf": {
     "title": "Amazing Spider-Man 74",
@@ -161,7 +242,10 @@
     "series": "Various Marvel titles",
     "title": "2001: A Space Odyssey 8",
     "issue": 2,
-    "cert": "2090785009"
+    "cert": "2090785009",
+    "signers": [
+      "Mike Royer"
+    ]
   },
   "1660057424930_kydy0i": {
     "title": "Fantastic Four 3",
@@ -170,63 +254,109 @@
   "1660057444237_b5w5xq": {
     "title": "Fantastic Four 44",
     "cert": "2498304005",
-    "issue": 44.002
+    "issue": 44.002,
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1660057499285_vdpmeg": {
     "title": "Fantastic Four 47",
-    "cert": "2548360001"
+    "cert": "2548360001",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1660057519028_ulqugv": {
     "title": "Fantastic Four 57",
-    "cert": "2548359003"
+    "cert": "2548359003",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1660057539183_nvnhcv": {
     "title": "Fantastic Four 58",
-    "cert": "2548359004"
+    "cert": "2548359004",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1660057558394_ekypho": {
     "title": "Fantastic Four 59",
     "issue": 59.001,
-    "cert": "2548360002"
+    "cert": "2548360002",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1660057577639_ddavy3": {
     "title": "Fantastic Four 60",
     "cert": "2548360003",
-    "issue": 60.001
+    "issue": 60.001,
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1660057642146_bpqmf0": {
     "title": "Fantastic Four 80",
-    "cert": "2548360006"
+    "cert": "2548360006",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1660057661581_orx7rk": {
     "title": "Fantastic Four 83",
-    "cert": "2548360007"
+    "cert": "2548360007",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1660057706306_mp1qlf": {
     "title": "Fantastic Four 87",
-    "cert": "2548360010"
+    "cert": "2548360010",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1660061865619_jqbb6f": {
     "title": "Fantastic Four 108",
     "cert": "2548360018",
-    "issue": 108.0
+    "issue": 108.0,
+    "signers": [
+      "Joe Sinnott",
+      "John Romita Sr."
+    ]
   },
   "1660061884614_nl17go": {
     "title": "Fantastic Four 109",
     "cert": "2548360012",
-    "issue": 109.0
+    "issue": 109.0,
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1660115798743_ndvouo": {
     "title": "Fantastic Four Annual 6",
-    "cert": "2493804007"
+    "cert": "2493804007",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1660115818801_cprhim": {
     "title": "Hulk 213",
-    "cert": "2548362011"
+    "cert": "2548362011",
+    "signers": [
+      "Sal Buscema",
+      "Lou Ferrigno",
+      "Tom Palmer"
+    ]
   },
   "1660115837422_um72sa": {
     "title": "Hulk 214",
-    "cert": "2548362005"
+    "cert": "2548362005",
+    "signers": [
+      "Sal Buscema",
+      "Lou Ferrigno"
+    ]
   },
   "1660115893740_esrdbo": {
     "title": "Amazing Spider-Man 88",
@@ -240,7 +370,10 @@
   "1660116025211_unhyde": {
     "series": "New Avengers",
     "title": "New Avengers 7 Neal Adams variant",
-    "cert": "0743695004"
+    "cert": "0743695004",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1660116088732_tdkb76": {
     "title": "Iron Man 13",
@@ -250,17 +383,34 @@
   "1660880065994_w8k7xf": {
     "series": "New Mutants",
     "title": "New Mutants 87",
-    "cert": "2493693003"
+    "cert": "2493693003",
+    "signers": [
+      "Tom DeFalco",
+      "Rob Liefeld",
+      "Todd McFarlane",
+      "Louise Simonson",
+      "Bob Wiacek"
+    ]
   },
   "1660880085756_ofkylo": {
     "series": "New Mutants",
     "title": "New Mutants 87",
-    "cert": "2493693004"
+    "cert": "2493693004",
+    "signers": [
+      "Tom DeFalco",
+      "Rob Liefeld",
+      "Todd McFarlane",
+      "Louise Simonson",
+      "Bob Wiacek"
+    ]
   },
   "1663207756734_ycxh8n": {
     "series": "Savage Tales",
     "title": "Savage Tales 1",
-    "cert": "1575706001"
+    "cert": "1575706001",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1663730196840_ugmp4h": {
     "title": "Daredevil 24",
@@ -273,11 +423,17 @@
   },
   "1663823704058_kr4cu4": {
     "title": "Avengers/JLA 2",
-    "cert": "3908057013"
+    "cert": "3908057013",
+    "signers": [
+      "George Perez"
+    ]
   },
   "1663823723229_nr0zy3": {
     "title": "Avengers/JLA 4",
-    "cert": "3908057017"
+    "cert": "3908057017",
+    "signers": [
+      "George Perez"
+    ]
   },
   "1663823761245_b0pv5k": {
     "title": "Daredevil 45",
@@ -289,14 +445,20 @@
   },
   "1664417499728_tbre5c": {
     "series": "Marvel Spotlight",
-    "title": "Marvel Spotlight 1 (v2) print error variant",
+    "title": "Marvel Spotlight 1 (v2) print error variant +sketch",
     "cert": "2677274006",
-    "issue": 1001
+    "issue": 1001,
+    "signers": [
+      "Pat Broderick"
+    ]
   },
   "1664417589463_bwj6dx": {
     "series": "Ms. Marvel",
     "title": "Ms. Marvel 18",
-    "cert": "1279138005"
+    "cert": "1279138005",
+    "signers": [
+      "Chris Claremont"
+    ]
   },
   "1664417607215_vnomdj": {
     "title": "Fantastic Four 91",
@@ -312,19 +474,29 @@
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 50",
     "cert": "2548359010",
-    "issue": 50.001
+    "issue": 50.001,
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1665148751414_p7ghne": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 51",
     "cert": "2548359011",
-    "issue": 51.001
+    "issue": 51.001,
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1665553165351_jn3ilq": {
     "series": "X-Men",
     "title": "X-Men 4 (v2)",
     "issue": 1000,
-    "cert": "4033734006"
+    "cert": "4033734006",
+    "signers": [
+      "Jim Lee",
+      "Scott Williams"
+    ]
   },
   "1666018540304_woa4qb": {
     "title": "Avengers 91",
@@ -339,74 +511,121 @@
   "1668262385635_nko0wq": {
     "title": "Amazing Spider-Man 64",
     "stan": true,
-    "cert": "1366713003"
+    "cert": "1366713003",
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "1668403984460_bzfyvd": {
     "title": "Avengers/JLA 2",
-    "cert": "3908057015"
+    "cert": "3908057015",
+    "signers": [
+      "George Perez"
+    ]
   },
   "1668404062133_sfkudu": {
     "series": "DC titles / JLA/Avengers",
     "title": "JLA/Avengers 1",
-    "cert": "3908057004"
+    "cert": "3908057004",
+    "signers": [
+      "George Perez"
+    ]
   },
   "1669432682164_zdhlna": {
     "series": "Various Marvel titles",
     "title": "2001: A Space Odyssey 1",
     "issue": 1,
-    "cert": "2090785011"
+    "cert": "2090785011",
+    "signers": [
+      "Mike Royer"
+    ]
   },
   "1669432807033_z5tekn": {
     "series": "New Mutants",
     "title": "New Mutants 99 Newsstand edition",
-    "cert": "1600499011"
+    "cert": "1600499011",
+    "signers": [
+      "Chris Claremont",
+      "Rob Liefeld",
+      "Bob McLeod",
+      "Fabian Nicieza"
+    ]
   },
   "1669432827701_ddkpgu": {
     "series": "DC titles / New Teen Titans",
     "title": "New Teen Titans 4",
-    "cert": "1274382009"
+    "cert": "1274382009",
+    "signers": [
+      "George Perez",
+      "Marv Wolfman"
+    ]
   },
   "1669432886342_u2pbje": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 43",
-    "cert": "2493803003"
+    "cert": "2493803003",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1669432906358_iramvb": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 45 pedigree",
-    "cert": "2493803004"
+    "cert": "2493803004",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1669432925661_xbsav9": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 49",
-    "cert": "2493803005"
+    "cert": "2493803005",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1669432947675_ddnddy": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 55",
-    "cert": "2493804015"
+    "cert": "2493804015",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1669432990588_sbmn9a": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 56 pedigree",
-    "cert": "2493804016"
+    "cert": "2493804016",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1669433011702_bqk0bh": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 76",
     "cert": "2493804002",
-    "issue": 76.002
+    "issue": 76.002,
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "1669433034351_mwhdma": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 87",
     "cert": "1956056007",
-    "issue": 87.001
+    "issue": 87.001,
+    "signers": [
+      "Joe Sinnott",
+      "Roy Thomas"
+    ]
   },
   "1669433076510_rvbkxt": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 95",
-    "cert": "2548360015"
+    "cert": "2548360015",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1669433096777_hncbtj": {
     "series": "X-Men",
@@ -417,27 +636,44 @@
   "1669701487188_tdztn3": {
     "series": "X-Men",
     "title": "X-Men 184",
-    "cert": "3840683013"
+    "cert": "3840683013",
+    "signers": [
+      "Chris Claremont",
+      "John Romita Jr.",
+      "Jim Shooter"
+    ]
   },
   "1669701542763_kha1ag": {
     "series": "X-Men",
     "title": "X-Men 13",
-    "cert": "2548359013"
+    "cert": "2548359013",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "1669701562050_bh8nrs": {
     "series": "X-Men",
     "title": "X-Men 21",
-    "cert": "1956056011"
+    "cert": "1956056011",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1669701579896_pnqnll": {
     "series": "X-Men",
     "title": "X-Men 27",
-    "cert": "2493621008"
+    "cert": "2493621008",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1669701597805_y0wfdm": {
     "series": "X-Men",
     "title": "X-Men 39",
-    "cert": "1592114005"
+    "cert": "1592114005",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1671331576552_pzeqjs": {
     "series": "X-Men",
@@ -485,26 +721,47 @@
     "series": "DC titles / Batman",
     "title": "Brave and the Bold 102",
     "cert": "3953432009",
-    "issue": 11
+    "issue": 11,
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1672591324322_tf35v5": {
     "title": "Daredevil 100",
-    "cert": "2582791013"
+    "cert": "2582791013",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1672719582273_oardc8": {
     "series": "Micronauts",
     "title": "Micronauts 8 Newsstand edition",
-    "cert": "2536781020"
+    "cert": "2536781020",
+    "signers": [
+      "Michael Golden",
+      "Bob McLeod",
+      "Al Milgrom",
+      "Jim Shooter"
+    ]
   },
   "1672719601157_vi1awf": {
     "series": "New Mutants",
     "title": "New Mutants 26",
-    "cert": "2536781023"
+    "cert": "2536781023",
+    "signers": [
+      "Chris Claremont",
+      "Bob McLeod",
+      "Jim Shooter",
+      "Bill Sienkiewicz"
+    ]
   },
   "1672914165439_muqu5x": {
     "series": "Super-Villain Team-Up",
     "title": "Super-Villain Team-Up 6 .30 variant",
-    "cert": "2582799005"
+    "cert": "2582799005",
+    "signers": [
+      "Marv Wolfman"
+    ]
   },
   "1673539491512_gshhxb": {
     "series": "Marvel Super Heroes: Secret Wars",
@@ -520,39 +777,64 @@
     "series": "X-Factor",
     "title": "X-Factor 6",
     "stan": true,
-    "cert": "1195877009"
+    "cert": "1195877009",
+    "signers": [
+      "Ron Frenz",
+      "Bob McLeod",
+      "Joe Rubinstein",
+      "Louise Simonson"
+    ]
   },
   "1674482990029_luq0qm": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 36",
-    "cert": "2493803006"
+    "cert": "2493803006",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1676866722039_txxhdq": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 76",
     "cert": "2682889001",
-    "issue": 76.001
+    "issue": 76.001,
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1676866772120_buugsk": {
     "series": "X-Men",
     "title": "X-Men 29",
-    "cert": "2582791010"
+    "cert": "2582791010",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1676866822062_p0fpom": {
     "series": "X-Men",
     "title": "X-Men 100 .30 variant",
-    "cert": "2536781016"
+    "cert": "2536781016",
+    "signers": [
+      "Chris Claremont",
+      "Marv Wolfman"
+    ]
   },
   "1676866838124_w557ye": {
     "series": "X-Men",
     "title": "X-Men 36",
-    "cert": "2582791011"
+    "cert": "2582791011",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1676866854203_lgjkzs": {
     "series": "X-Men",
     "title": "X-Men 24",
     "cert": "2582791008",
-    "issue": 24.001
+    "issue": 24.001,
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1676952574650_wram1k": {
     "title": "Daredevil 3",
@@ -566,13 +848,19 @@
   "1677246416052_bzgti4": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 95",
-    "cert": "2582791007"
+    "cert": "2582791007",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1677305454819_xleuh7": {
     "series": "DC titles / Various DC titles",
     "title": "Omega Men 3",
     "issue": 3,
-    "cert": "2582799006"
+    "cert": "2582799006",
+    "signers": [
+      "Marv Wolfman"
+    ]
   },
   "1677908047672_cdcp9b": {
     "title": "Amazing Spider-Man 32",
@@ -581,7 +869,11 @@
   "1678637539459_n9jtli": {
     "series": "Micronauts",
     "title": "Micronauts 1 Whitman variant",
-    "cert": "1956061003"
+    "cert": "1956061003",
+    "signers": [
+      "Michael Golden",
+      "Joe Rubinstein"
+    ]
   },
   "1678637667816_e5irvr": {
     "series": "DC titles / Tales of the Teen Titans",
@@ -626,107 +918,178 @@
   "1682086596951_riwhff": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 41",
-    "cert": "2582842006"
+    "cert": "2582842006",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1682097017900_vqf4u7": {
     "title": "Journey into Mystery 90",
-    "cert": "2582842005"
+    "cert": "2582842005",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1682097036634_x3tbex": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 48",
-    "cert": "2582842004"
+    "cert": "2582842004",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1682097054215_lbrx77": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 48",
-    "cert": "2582842003"
+    "cert": "2582842003",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1682173013290_iwa4uh": {
     "title": "Fantastic Four 45",
-    "cert": "2582842001"
+    "cert": "2582842001",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1682173052028_anbi0f": {
     "title": "Iron Man 1",
     "stan": true,
-    "cert": "2582842002"
+    "cert": "2582842002",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1682258151186_dnxj1x": {
     "series": "DC titles / Forever People",
     "title": "Forever People 1",
-    "cert": "4045292001"
+    "cert": "4045292001",
+    "signers": [
+      "Marv Wolfman"
+    ]
   },
   "1682265890662_suf0ly": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 64",
-    "cert": "3979020001"
+    "cert": "3979020001",
+    "signers": [
+      "Jeremy Renner"
+    ]
   },
   "1682415399796_wnucy3": {
     "series": "X-Factor",
     "title": "X-Factor 6 Canadian variant",
-    "cert": "2679062009"
+    "cert": "2679062009",
+    "signers": [
+      "Ron Frenz",
+      "Bob McLeod",
+      "Joe Rubinstein",
+      "Jim Shooter"
+    ]
   },
   "1682527496801_orwmvm": {
     "series": "Micronauts",
     "title": "Micronauts 8",
-    "cert": "2582838008"
+    "cert": "2582838008",
+    "signers": [
+      "Michael Golden",
+      "Al Milgrom"
+    ]
   },
   "1682527514210_bncl3e": {
     "series": "Spectacular Spider-Man",
     "title": "Spectacular Spider-Man 64",
-    "cert": "2679062013"
+    "cert": "2679062013",
+    "signers": [
+      "Tom DeFalco",
+      "Al Milgrom",
+      "Jim Shooter"
+    ]
   },
   "1682528485840_cve3pl": {
     "title": "Daredevil 5 (v2) variant",
     "series": "Daredevil",
     "issue": 1002,
-    "cert": "2582838005"
+    "cert": "2582838005",
+    "signers": [
+      "Jimmy Palmiotti"
+    ]
   },
   "1689523353269_iuemqw": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 86",
-    "cert": "2682890008"
+    "cert": "2682890008",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1689523828569_dhn9gu": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 83",
-    "cert": "2682890006"
+    "cert": "2682890006",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1689561236790_jb5ztt": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 88",
-    "cert": "2682890025"
+    "cert": "2682890025",
+    "signers": [
+      "Neal Adams",
+      "Joe Giella"
+    ]
   },
   "1689561992109_ntvfsy": {
     "series": "DC titles / Batman",
     "title": "Batman 234",
     "cert": "2682890023",
-    "issue": 3
+    "issue": 3,
+    "signers": [
+      "Neal Adams",
+      "Joe Giella"
+    ]
   },
   "1689563519806_f22a4l": {
     "series": "DC titles / Aquaman",
     "title": "Aquaman 52",
-    "cert": "2682890014"
+    "cert": "2682890014",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1689564123669_ikiuxr": {
     "series": "DC titles / Superman",
     "title": "Superman 251",
-    "cert": "2682890012"
+    "cert": "2682890012",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1689564660741_l20dki": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 85",
-    "cert": "2682890007"
+    "cert": "2682890007",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1689565361999_riekcd": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 82",
-    "cert": "2682890005"
+    "cert": "2682890005",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1689565585072_g4c9tq": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 80",
-    "cert": "2682890002"
+    "cert": "2682890002",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1689569026467_huxy9t": {
     "series": "X-Factor",
@@ -737,39 +1100,76 @@
     "series": "X-Men",
     "title": "X-Men 65",
     "cert": "2547706008",
-    "issue": 65.001
+    "issue": 65.001,
+    "signers": [
+      "Neal Adams",
+      "Tom Palmer",
+      "Roy Thomas"
+    ]
   },
   "1690691341537_ptrth2": {
     "title": "Avengers 93",
-    "cert": "2547706004"
+    "cert": "2547706004",
+    "signers": [
+      "Neal Adams",
+      "Tom Palmer",
+      "Roy Thomas"
+    ]
   },
   "1690691377408_up1dgb": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 77",
-    "cert": "2682890001"
+    "cert": "2682890001",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1690691443886_n5wvpx": {
     "series": "DC titles / Flash",
     "title": "Flash 160",
-    "cert": "2582756003"
+    "cert": "2582756003",
+    "signers": [
+      "Joe Giella"
+    ]
   },
   "1690691475973_fqitxu": {
     "title": "Avengers 77 pedigree",
-    "cert": "2547706002"
+    "cert": "2547706002",
+    "signers": [
+      "Tom Palmer",
+      "Roy Thomas"
+    ]
   },
   "1690691494038_kndevl": {
     "series": "X-Men",
     "title": "X-Men 63",
-    "cert": "2547706006"
+    "cert": "2547706006",
+    "signers": [
+      "Neal Adams",
+      "Tom Palmer",
+      "Roy Thomas"
+    ]
   },
   "1690691526437_zaodhw": {
     "title": "Avengers 36",
-    "cert": "2729027001"
+    "cert": "2729027001",
+    "signers": [
+      "Larry Lieber",
+      "Roy Thomas"
+    ]
   },
   "1690691544344_mcc0wc": {
     "series": "X-Men",
     "title": "X-Men 193 Canadian variant",
-    "cert": "2536781017"
+    "cert": "2536781017",
+    "signers": [
+      "Sal Buscema",
+      "Chris Claremont",
+      "John Romita Jr.",
+      "Bob McLeod",
+      "Jim Shooter",
+      "Roy Thomas"
+    ]
   },
   "1692191317887_vnugft": {
     "title": "Daredevil 12",
@@ -812,221 +1212,396 @@
     "title": "Fantastic Four 22",
     "stan": true,
     "cert": "2582756001",
-    "issue": 22.001
+    "issue": 22.001,
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1692194364137_mhbii7": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 5",
-    "cert": "2582756005"
+    "cert": "2582756005",
+    "signers": [
+      "Joe Giella"
+    ]
   },
   "1692194372517_zy1soc": {
     "series": "DC titles / Flash",
     "title": "Flash 124",
-    "cert": "2582756002"
+    "cert": "2582756002",
+    "signers": [
+      "Joe Giella"
+    ]
   },
   "1692194383971_if3mam": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 9",
-    "cert": "2582756006"
+    "cert": "2582756006",
+    "signers": [
+      "Joe Giella",
+      "Roy Thomas"
+    ]
   },
   "1693757347223_udimnk": {
     "series": "DC titles / New Gods",
     "title": "New Gods 1",
-    "cert": "2728917001"
+    "cert": "2728917001",
+    "signers": [
+      "Marv Wolfman"
+    ]
   },
   "1693842828161_ykahmy": {
     "series": "Marvel Super-Heroes",
     "title": "Marvel Super-Heroes 12",
     "cert": "2546543008",
-    "issue": 12.002
+    "issue": 12.002,
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1693844748286_gebrr8": {
     "series": "Transformers",
     "title": "Transformers 1",
-    "cert": "2728944003"
+    "cert": "2728944003",
+    "signers": [
+      "Jim Shooter",
+      "Bill Sienkiewicz"
+    ]
   },
   "1693847583565_l4fyv1": {
     "title": "Amazing Spider-Man 400 variant +sketch",
-    "cert": "2729003001"
+    "cert": "2729003001",
+    "signers": [
+      "Mark Bagley",
+      "Bob Budiansky",
+      "Gerry Conway",
+      "Tom DeFalco",
+      "John Romita Jr.",
+      "Al Milgrom",
+      "Joe Rubinstein",
+      "Bob Sharen",
+      "Marv Wolfman"
+    ]
   },
   "1693849841680_jnrp1x": {
     "series": "Spider-Man and his Amazing Friends",
     "title": "Spider-Man and his Amazing Friends 1 Newsstand edition",
     "cert": "2547707013",
-    "issue": 1.002
+    "issue": 1.002,
+    "signers": [
+      "Chris Claremont",
+      "Tom DeFalco",
+      "John Romita Jr.",
+      "Al Milgrom",
+      "Bob Sharen",
+      "Jim Shooter"
+    ]
   },
   "1693849858040_k81b4z": {
     "series": "Marvel Team-Up",
     "title": "Marvel Team-Up 141 Canadian variant",
-    "cert": "2728996006"
+    "cert": "2728996006",
+    "signers": [
+      "Arthur Adams",
+      "Tom DeFalco"
+    ]
   },
   "1693849907198_e8adxy": {
     "title": "Avengers 40",
-    "cert": "2546543007"
+    "cert": "2546543007",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1693927494731_xeaee3": {
     "series": "DC titles / Various DC titles",
     "title": "Steel: the Indestructible Man 1",
     "issue": 4,
-    "cert": "2728944010"
+    "cert": "2728944010",
+    "signers": [
+      "Gerry Conway",
+      "Joe Giella",
+      "Al Milgrom"
+    ]
   },
   "1693927510203_mtqdtn": {
     "title": "Daredevil 67",
-    "cert": "2546543003"
+    "cert": "2546543003",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1693927528593_hbkrnb": {
     "title": "Giant-Size Super-Stars 1",
     "issue": 21.0,
-    "cert": "2546543009"
+    "cert": "2546543009",
+    "signers": [
+      "Gerry Conway",
+      "Roy Thomas"
+    ]
   },
   "1693927539952_nef4mx": {
     "series": "Punisher Annual",
     "title": "Punisher Annual 2",
-    "cert": "2547707003"
+    "cert": "2547707003",
+    "signers": [
+      "Gerry Conway",
+      "Tom DeFalco",
+      "Tom Palmer"
+    ]
   },
   "1693927554797_jwm1yk": {
     "series": "Spectacular Spider-Man",
     "title": "Spectacular Spider-Man 22",
-    "cert": "2547707012"
+    "cert": "2547707012",
+    "signers": [
+      "Gerry Conway",
+      "Doug Moench",
+      "Don Perlin",
+      "Joe Rubinstein",
+      "Jim Shooter",
+      "Mike Zeck"
+    ]
   },
   "1693927570416_ndsqen": {
     "series": "Various Marvel titles",
     "title": "Guardians of the Galaxy 1 (v3)",
     "issue": 12,
-    "cert": "2728944001"
+    "cert": "2728944001",
+    "signers": [
+      "Brian Bendis",
+      "Steve McNiven"
+    ]
   },
   "1693935750635_h0wrvk": {
     "series": "ROM",
     "title": "ROM 1 Newsstand edition",
-    "cert": "2728944002"
+    "cert": "2728944002",
+    "signers": [
+      "Frank Miller",
+      "Joe Rubinstein"
+    ]
   },
   "1693968871163_y1m0ai": {
     "title": "Journey into Mystery 104",
     "stan": true,
-    "cert": "2548359008"
+    "cert": "2548359008",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1693968950412_cxyjxo": {
     "series": "X-Men",
     "title": "X-Men 100",
-    "cert": "2502772001"
+    "cert": "2502772001",
+    "signers": [
+      "Chris Claremont",
+      "Marv Wolfman"
+    ]
   },
   "1693968982743_gstr5n": {
     "series": "X-Factor",
     "title": "X-Factor 24",
-    "cert": "2057734005"
+    "cert": "2057734005",
+    "signers": [
+      "Tom DeFalco",
+      "Walt Simonson",
+      "Louise Simonson"
+    ]
   },
   "1693969029557_suvwbu": {
     "series": "DC titles / Tales of the Teen Titans",
     "title": "Tales of the Teen Titans 44",
-    "cert": "2073878009"
+    "cert": "2073878009",
+    "signers": [
+      "George Perez",
+      "Marv Wolfman"
+    ]
   },
   "1693969045490_nozgbx": {
     "series": "Nova",
     "title": "Nova 1",
-    "cert": "2073878002"
+    "cert": "2073878002",
+    "signers": [
+      "Joe Sinnott",
+      "Marv Wolfman"
+    ]
   },
   "1694005493876_qzpdlr": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 42",
-    "cert": "2548358002"
+    "cert": "2548358002",
+    "signers": [
+      "Larry Lieber",
+      "Joe Sinnott"
+    ]
   },
   "1694005509017_b1bd8n": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 41",
     "cert": "2548358001",
-    "issue": 41.001
+    "issue": 41.001,
+    "signers": [
+      "Larry Lieber",
+      "Joe Sinnott"
+    ]
   },
   "1694005523653_k0cucw": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 41",
     "cert": "2548357001",
-    "issue": 41.0
+    "issue": 41.0,
+    "signers": [
+      "Larry Lieber",
+      "Joe Sinnott"
+    ]
   },
   "1694005538813_a0adoj": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 58",
-    "cert": "2548359012"
+    "cert": "2548359012",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1694005550234_rh8olh": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 51",
     "cert": "2548357003",
-    "issue": 51.0
+    "issue": 51.0,
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1694005568393_a8edch": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 50",
     "cert": "2548357002",
-    "issue": 50.0
+    "issue": 50.0,
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1694005584019_aiwnrk": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 47",
-    "cert": "2548358003"
+    "cert": "2548358003",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1694005599871_xmoufc": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 48",
-    "cert": "2548358004"
+    "cert": "2548358004",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1694102174579_kgzs2d": {
     "title": "Hulk 271 Newsstand edition",
-    "cert": "2493801006"
+    "cert": "2493801006",
+    "signers": [
+      "Al Milgrom",
+      "Bob Sharen",
+      "Jim Shooter"
+    ]
   },
   "1694102189589_bhnzqu": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 88",
-    "cert": "2493804012"
+    "cert": "2493804012",
+    "signers": [
+      "Neal Adams",
+      "Joe Giella"
+    ]
   },
   "1694102254652_wyemkt": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 84",
-    "cert": "1956062013"
+    "cert": "1956062013",
+    "signers": [
+      "Neal Adams",
+      "Denny O'Neil"
+    ]
   },
   "1694102270126_xrflfh": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 82",
-    "cert": "1956062020"
+    "cert": "1956062020",
+    "signers": [
+      "Neal Adams",
+      "Denny O'Neil"
+    ]
   },
   "1694102300484_wvdubv": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 78",
-    "cert": "1956061005"
+    "cert": "1956061005",
+    "signers": [
+      "Neal Adams",
+      "Denny O'Neil"
+    ]
   },
   "1694102316554_ewr5v2": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 78",
-    "cert": "1956061008"
+    "cert": "1956061008",
+    "signers": [
+      "Neal Adams",
+      "Denny O'Neil"
+    ]
   },
   "1694102332465_znoqwl": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 77",
-    "cert": "1956061010"
+    "cert": "1956061010",
+    "signers": [
+      "Neal Adams",
+      "Denny O'Neil"
+    ]
   },
   "1694106002879_gw7syk": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 81",
     "cert": "2493621001",
-    "issue": 81.001
+    "issue": 81.001,
+    "signers": [
+      "Neal Adams",
+      "Denny O'Neil"
+    ]
   },
   "1694106063815_kllnsa": {
     "series": "X-Men",
     "title": "X-Men 222",
-    "cert": "1587802018"
+    "cert": "1587802018",
+    "signers": [
+      "Chris Claremont"
+    ]
   },
   "1694106085932_xxm9qd": {
     "title": "Journey into Mystery 96",
     "stan": true,
-    "cert": "1182956001"
+    "cert": "1182956001",
+    "signers": [
+      "Larry Lieber",
+      "Joe Sinnott"
+    ]
   },
   "1694106254141_ironxa": {
     "title": "Fantastic Four 286 Canadian variant",
-    "cert": "2101246013"
+    "cert": "2101246013",
+    "signers": [
+      "Jim Lee"
+    ]
   },
   "1697644382152_crqty1": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 78",
-    "cert": "2547719015"
+    "cert": "2547719015",
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "1697644400590_d8xpjm": {
     "series": "Tales to Astonish",
@@ -1035,36 +1610,57 @@
   },
   "1697692785052_i0yhup": {
     "title": "Iron Man 3",
-    "cert": "2547719003"
+    "cert": "2547719003",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1697692802318_ti4yx4": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 86",
     "cert": "2547719019",
-    "issue": 86.001
+    "issue": 86.001,
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1697692819354_sdlchd": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 98",
-    "cert": "2547719020"
+    "cert": "2547719020",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1697724015856_skcbec": {
     "title": "Iron Man 8",
-    "cert": "2547719010"
+    "cert": "2547719010",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1697724034285_nu1jzn": {
     "title": "Journey into Mystery 105",
-    "cert": "2728943002"
+    "cert": "2728943002",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1697724056948_dg9g1r": {
     "series": "Marvel Super-Heroes",
     "title": "Marvel Super-Heroes 1",
-    "cert": "2728943003"
+    "cert": "2728943003",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1697724078370_snymtc": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 61",
-    "cert": "2547719013"
+    "cert": "2547719013",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1697724118373_kf4iwl": {
     "series": "Tales to Astonish",
@@ -1074,98 +1670,175 @@
   "1697773515765_pu2lxt": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 85",
-    "cert": "2547719017"
+    "cert": "2547719017",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1697773533285_tcuo8e": {
     "title": "Avengers 30",
-    "cert": "2547719007"
+    "cert": "2547719007",
+    "signers": [
+      "Larry Lieber",
+      "Roy Thomas"
+    ]
   },
   "1697773593493_la50fe": {
     "title": "Iron Man 10",
     "stan": true,
-    "cert": "2547719004"
+    "cert": "2547719004",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1697811402970_waul0d": {
     "series": "Strange Tales",
     "title": "Strange Tales 149",
-    "cert": "2547719018"
+    "cert": "2547719018",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1697811438134_m6503i": {
     "title": "Iron Man 10",
-    "cert": "2547719005"
+    "cert": "2547719005",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1697811455997_oy9lqu": {
     "title": "Iron Man Annual 1",
-    "cert": "2547719006"
+    "cert": "2547719006",
+    "signers": [
+      "Larry Lieber",
+      "Roy Thomas"
+    ]
   },
   "1702183497519_txsqqz": {
     "series": "Marvel Spotlight",
     "title": "Marvel Spotlight 29 .30 variant",
-    "cert": "2679062011"
+    "cert": "2679062011",
+    "signers": [
+      "Al Milgrom",
+      "Doug Moench",
+      "Don Perlin"
+    ]
   },
   "1702183548411_pl36fe": {
     "series": "X-Men",
     "title": "X-Men 96",
-    "cert": "2728912005"
+    "cert": "2728912005",
+    "signers": [
+      "Sal Buscema",
+      "Chris Claremont",
+      "Roy Thomas",
+      "Marv Wolfman"
+    ]
   },
   "1702183564006_utbjsz": {
     "series": "New Avengers",
     "title": "New Avengers 7 Neal Adams variant",
-    "cert": "2546544004"
+    "cert": "2546544004",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1702183579570_mq72pf": {
     "series": "New Avengers",
     "title": "New Avengers 7 Neal Adams variant",
-    "cert": "2546544011"
+    "cert": "2546544011",
+    "signers": [
+      "Neal Adams",
+      "Mark Morales"
+    ]
   },
   "1710772238804_lnzztz": {
     "title": "Fantastic Four 142",
-    "cert": "2690087905"
+    "cert": "2690087905",
+    "signers": [
+      "Gerry Conway",
+      "Roy Thomas"
+    ]
   },
   "1710772260866_huj8dj": {
     "series": "DC titles / Superman",
     "title": "Superman 400",
-    "cert": "2729023004"
+    "cert": "2729023004",
+    "signers": [
+      "Howard Chaykin",
+      "Klaus Janson",
+      "Frank Miller",
+      "Walt Simonson"
+    ]
   },
   "1711597996406_rfxurb": {
     "series": "Shanna the She-Devil",
     "title": "Shanna the She-Devil 1",
-    "cert": "2547718017"
+    "cert": "2547718017",
+    "signers": [
+      "Jim Steranko",
+      "Roy Thomas"
+    ]
   },
   "1711598013244_cvkokx": {
     "series": "Shanna the She-Devil",
     "title": "Shanna the She-Devil 1",
-    "cert": "2547718018"
+    "cert": "2547718018",
+    "signers": [
+      "Jim Steranko",
+      "Roy Thomas"
+    ]
   },
   "1711774940751_rswe2x": {
     "series": "X-Men",
     "title": "X-Men 56",
-    "cert": "2547718012"
+    "cert": "2547718012",
+    "signers": [
+      "Tom Palmer",
+      "Roy Thomas"
+    ]
   },
   "1711774958429_cuyzod": {
     "series": "X-Men",
     "title": "X-Men 28",
-    "cert": "2547718007"
+    "cert": "2547718007",
+    "signers": [
+      "Dick Ayers",
+      "Roy Thomas"
+    ]
   },
   "1711774970940_sj87zo": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 97",
-    "cert": "2547718002"
+    "cert": "2547718002",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1711987466970_hbwjlb": {
     "series": "Strange Tales",
     "title": "Strange Tales 167",
-    "cert": "2547718015"
+    "cert": "2547718015",
+    "signers": [
+      "Jim Steranko"
+    ]
   },
   "1711987486662_l3yf9f": {
     "series": "X-Men",
     "title": "X-Men 21",
-    "cert": "2547718008"
+    "cert": "2547718008",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1711989997944_akxoxr": {
     "title": "Giant-Size Spider-Man 2",
     "issue": 19,
-    "cert": "2547118016"
+    "cert": "2547118016",
+    "signers": [
+      "Al Milgrom",
+      "Roy Thomas"
+    ]
   },
   "1711990039057_s8ayzg": {
     "title": "Amazing Spider-Man 61",
@@ -1173,7 +1846,11 @@
   },
   "1711990076969_ho2jwt": {
     "title": "Amazing Spider-Man 138",
-    "cert": "2547718014"
+    "cert": "2547718014",
+    "signers": [
+      "Gerry Conway",
+      "Roy Thomas"
+    ]
   },
   "1714307466265_lacxua": {
     "series": "Tales to Astonish",
@@ -1183,60 +1860,101 @@
   "1714307516920_n4haeu": {
     "series": "Strange Tales",
     "title": "Strange Tales 138",
-    "cert": "2728751002"
+    "cert": "2728751002",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1714307533567_zx4dpo": {
     "title": "Avengers 15",
-    "cert": "2728751001"
+    "cert": "2728751001",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1714314853623_is4bzl": {
     "series": "X-Men",
     "title": "X-Men 75 pedigree",
-    "cert": "2728927001"
+    "cert": "2728927001",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1714314870335_gij6bo": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 74",
     "cert": "2582841022",
-    "issue": 74.0
+    "issue": 74.0,
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1714314886877_p4ojuu": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 74",
     "cert": "2582841023",
-    "issue": 74.001
+    "issue": 74.001,
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1714314919891_xtncde": {
     "series": "Sub-Mariner",
     "title": "Sub-Mariner 7",
-    "cert": "2728927002"
+    "cert": "2728927002",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1714314976618_owe37w": {
     "series": "X-Men Annual",
     "title": "X-Men Annual 14",
-    "cert": "2729093003"
+    "cert": "2729093003",
+    "signers": [
+      "Arthur Adams",
+      "Chris Claremont",
+      "Michael Golden",
+      "Jim Lee"
+    ]
   },
   "1714315021998_py6to4": {
     "series": "X-Men",
     "title": "X-Men 4 (v2)",
     "issue": 1000.001,
-    "cert": "2728905002"
+    "cert": "2728905002",
+    "signers": [
+      "Tom DeFalco",
+      "Jim Lee"
+    ]
   },
   "1714315086543_qpbrgp": {
     "series": "Deadly Hands of Kung Fu",
     "title": "Deadly Hands of Kung Fu 22",
-    "cert": "3736336001"
+    "cert": "3736336001",
+    "signers": [
+      "Chris Claremont",
+      "Keith Giffen"
+    ]
   },
   "1714315102895_phzufu": {
     "series": "Various Marvel titles",
     "title": "Vampire Tales 1",
     "issue": 18,
-    "cert": "2582872001"
+    "cert": "2582872001",
+    "signers": [
+      "Chris Claremont",
+      "Roy Thomas"
+    ]
   },
   "1714315119483_cxglm8": {
     "title": "Captain Britain 1",
     "cert": "4279198001",
-    "issue": 1.0
+    "issue": 1.0,
+    "signers": [
+      "Chris Claremont",
+      "Larry Lieber",
+      "Jim Steranko"
+    ]
   },
   "1716983893614_upauha": {
     "series": "Tales to Astonish",
@@ -1278,7 +1996,12 @@
     "series": "X-Men",
     "title": "X-Men 134",
     "stan": true,
-    "cert": "1235698001"
+    "cert": "1235698001",
+    "signers": [
+      "Terry Austin",
+      "Chris Claremont",
+      "Jim Shooter"
+    ]
   },
   "1719120128090_zkeddn": {
     "title": "Avengers 65",
@@ -1295,7 +2018,10 @@
   },
   "1719120200975_fmggi2": {
     "title": "Amazing Spider-Man 95",
-    "cert": "4266886001"
+    "cert": "4266886001",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1719120310468_f1u6py": {
     "series": "X-Men",
@@ -1306,11 +2032,20 @@
     "series": "Misc titles",
     "title": "Spawn 9",
     "issue": 5,
-    "cert": "1273266014"
+    "cert": "1273266014",
+    "signers": [
+      "Todd McFarlane"
+    ]
   },
   "1719120342936_ehgl4w": {
     "title": "Amazing Spider-Man Annual 16 +sketch",
-    "cert": "1412640008"
+    "cert": "1412640008",
+    "signers": [
+      "John Romita Jr.",
+      "Jim Shooter",
+      "John Romita Sr.",
+      "Roger Stern"
+    ]
   },
   "1719120374495_kybcmn": {
     "title": "Giant-Size Captain Marvel 1",
@@ -1354,7 +2089,10 @@
     "title": "Tales of Suspense 76",
     "stan": true,
     "cert": "0982587010",
-    "issue": 76.001
+    "issue": 76.001,
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "1720196559854_jqdzi5": {
     "title": "Avengers 76",
@@ -1368,75 +2106,125 @@
   "1724377426051_agq6y6": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 43",
-    "cert": "2682868023"
+    "cert": "2682868023",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724377462570_vwqefe": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 67",
     "stan": true,
-    "cert": "2682868004"
+    "cert": "2682868004",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724720170201_pjo5cj": {
     "title": "Journey into Mystery 110",
-    "cert": "2682868020"
+    "cert": "2682868020",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724720186698_bm8put": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 59",
-    "cert": "2682868012"
+    "cert": "2682868012",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724720202704_ktaznj": {
     "title": "Avengers 14",
-    "cert": "2682868024"
+    "cert": "2682868024",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724720269130_wnmzec": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 55",
-    "cert": "2682868003"
+    "cert": "2682868003",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724776334019_uv2qs8": {
     "title": "Journey into Mystery 117",
-    "cert": "2682868021"
+    "cert": "2682868021",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724776356727_m0yhm2": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 82",
-    "cert": "2682868009"
+    "cert": "2682868009",
+    "signers": [
+      "Larry Lieber",
+      "Roy Thomas"
+    ]
   },
   "1724776412856_ogszhl": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 64",
-    "cert": "2682868008"
+    "cert": "2682868008",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724776432800_mwxsqv": {
     "title": "Avengers 37",
-    "cert": "2682868006"
+    "cert": "2682868006",
+    "signers": [
+      "Larry Lieber",
+      "Roy Thomas"
+    ]
   },
   "1724776451898_ur6vxx": {
     "title": "Journey into Mystery 122",
-    "cert": "2682868002"
+    "cert": "2682868002",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724929493977_pnlnai": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 92",
-    "cert": "2682868007"
+    "cert": "2682868007",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724929511445_soteeg": {
     "title": "Journey into Mystery 121",
-    "cert": "2682868011"
+    "cert": "2682868011",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724929542782_wgnnxi": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 89",
-    "cert": "2682868016"
+    "cert": "2682868016",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724929559259_ndkvhm": {
     "title": "Iron Man 14",
-    "cert": "2682868017"
+    "cert": "2682868017",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1724929594653_ubsqgx": {
     "title": "Journey into Mystery 121",
-    "cert": "2682868022"
+    "cert": "2682868022",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "1728383469150_j4lyvj": {
     "title": "Fantastic Four 45",
@@ -1452,13 +2240,21 @@
   "1728400925864_tg26ri": {
     "series": "X-Men",
     "title": "X-Men 3",
-    "cert": "1010126003"
+    "cert": "1010126003",
+    "signers": [
+      "Gene Colan"
+    ]
   },
   "1728639600671_u4br35": {
     "title": "Hulk 180",
     "stan": true,
     "cert": "1322619001",
-    "issue": 180.001
+    "issue": 180.001,
+    "signers": [
+      "John Romita Sr.",
+      "Roy Thomas",
+      "Len Wein"
+    ]
   },
   "1728639628438_lfrope": {
     "title": "Fantastic Four 9",
@@ -1475,7 +2271,10 @@
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 77",
     "stan": true,
-    "cert": "0982587011"
+    "cert": "0982587011",
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "1728651908892_uab1uq": {
     "series": "Tales of Suspense",
@@ -1491,7 +2290,10 @@
   "1728661994214_lol88x": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 85",
-    "cert": "1003002008"
+    "cert": "1003002008",
+    "signers": [
+      "Gene Colan"
+    ]
   },
   "1728662013113_uxl4ij": {
     "series": "X-Men",
@@ -1531,7 +2333,10 @@
   "1729078964342_jjtugn": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 92",
-    "cert": "1003001013"
+    "cert": "1003001013",
+    "signers": [
+      "Gene Colan"
+    ]
   },
   "1729078999733_nfge9w": {
     "series": "Tales of Suspense",
@@ -1548,7 +2353,10 @@
     "series": "X-Men",
     "title": "X-Men 106",
     "stan": true,
-    "cert": "1235663010"
+    "cert": "1235663010",
+    "signers": [
+      "Chris Claremont"
+    ]
   },
   "1729164706396_hd4vlp": {
     "title": "Avengers 98",
@@ -1557,7 +2365,10 @@
   "1729164723432_t19tev": {
     "title": "Amazing Spider-Man Annual 16",
     "stan": true,
-    "cert": "1118266006"
+    "cert": "1118266006",
+    "signers": [
+      "John Romita Jr."
+    ]
   },
   "1729164740122_yblkko": {
     "title": "Giant-Size Super-Stars 1",
@@ -1585,7 +2396,11 @@
     "series": "Various Marvel titles",
     "title": "Secret War 2 Dell'Otto variant",
     "issue": 17,
-    "cert": "1953428007"
+    "cert": "1953428007",
+    "signers": [
+      "Brian Bendis",
+      "Gabrielle Dell'Otto"
+    ]
   },
   "1735992403553_ywnbt2": {
     "series": "DC titles / Shazam",
@@ -1609,12 +2424,19 @@
     "series": "X-Men",
     "title": "X-Men 4 (v2)",
     "issue": 1000.002,
-    "cert": "4461828010"
+    "cert": "4461828010",
+    "signers": [
+      "Jim Lee",
+      "Scott Williams"
+    ]
   },
   "1746545587364_f2gguf": {
     "series": "Young Avengers",
     "title": "Young Avengers 1",
-    "cert": "0995297003"
+    "cert": "0995297003",
+    "signers": [
+      "Jimmy Cheung"
+    ]
   },
   "1746545607830_sxoavf": {
     "title": "Amazing Spider-Man 105",
@@ -1627,7 +2449,11 @@
   "1746579899533_b3rk57": {
     "series": "Marvel Team-Up",
     "title": "Marvel Team-Up 141 Canadian variant +sketch",
-    "cert": "4285183001"
+    "cert": "4285183001",
+    "signers": [
+      "Arthur Adams",
+      "Tom DeFalco"
+    ]
   },
   "1746672608766_cjcqmu": {
     "title": "Amazing Spider-Man 98",
@@ -1655,7 +2481,12 @@
   },
   "1746764275319_zuoiq2": {
     "title": "Amazing Spider-Man 238 Canadian variant +sketch",
-    "cert": "4211696001"
+    "cert": "4211696001",
+    "signers": [
+      "Tom DeFalco",
+      "John Romita Jr.",
+      "Jim Shooter"
+    ]
   },
   "1746804765273_hxsvua": {
     "title": "Fantastic Four 86",
@@ -1673,7 +2504,10 @@
   "1756300072355_rrcfe4": {
     "title": "Hulk 181",
     "stan": true,
-    "cert": "4623602005"
+    "cert": "4623602005",
+    "signers": [
+      "Herb Trimpe"
+    ]
   },
   "1756300082400_qyjkny": {
     "series": "X-Men",
@@ -1696,32 +2530,50 @@
     "series": "Power Man & Iron Fist",
     "title": "Power Man and Iron Fist 50",
     "stan": true,
-    "cert": "1272270003"
+    "cert": "1272270003",
+    "signers": [
+      "Chris Claremont"
+    ]
   },
   "1757397776076_rgqusl": {
     "title": "Amazing Spider-Man 107",
-    "cert": "2547718001"
+    "cert": "2547718001",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1757397786024_cgn9vf": {
     "title": "Giant-Size Spider-Man 1",
     "issue": 16,
-    "cert": "2547718004"
+    "cert": "2547718004",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1757397794617_i2mkdk": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 87",
     "cert": "2547718003",
-    "issue": 87.0
+    "issue": 87.0,
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "1760198747381_ufw3n4": {
     "series": "DC titles / Forever People",
     "title": "Forever People 1",
-    "cert": "4623601004"
+    "cert": "4623601004",
+    "signers": [
+      "Al Plastino"
+    ]
   },
   "1760198756065_ne4hjp": {
     "title": "Captain America 100",
     "stan": true,
-    "cert": "4633601003"
+    "cert": "4633601003",
+    "signers": [
+      "Joe Simon"
+    ]
   },
   "1760198765184_i8wy1z": {
     "series": "Marvel Premiere",
@@ -1732,17 +2584,26 @@
   "1760198774114_evvr1y": {
     "title": "Amazing Spider-Man 73",
     "stan": true,
-    "cert": "4623601001"
+    "cert": "4623601001",
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "1761920054532_ylfyxz": {
     "series": "Super-Villain Team-Up",
     "title": "Super-Villain Team-Up 7 .30 variant",
-    "cert": "2582799008"
+    "cert": "2582799008",
+    "signers": [
+      "Marv Wolfman"
+    ]
   },
   "1762148835875_ncu3ey": {
     "series": "X-Men",
     "title": "X-Men 244",
-    "cert": "4229826001"
+    "cert": "4229826001",
+    "signers": [
+      "Chris Claremont"
+    ]
   },
   "1762148846737_gmp8xt": {
     "series": "Tales to Astonish",
@@ -1845,7 +2706,10 @@
     "series": "Various Marvel titles",
     "title": "X-Force 2 Newsstand edition",
     "issue": 22,
-    "cert": "4429408001"
+    "cert": "4429408001",
+    "signers": [
+      "Rob Liefeld"
+    ]
   },
   "1765470173228_taqrhw": {
     "title": "Giant-Size Super-Villain Team-Up 1",
@@ -1890,7 +2754,10 @@
     "title": "X-Men 65",
     "stan": true,
     "cert": "1519250010",
-    "issue": 65.0
+    "issue": 65.0,
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "1776050440529_xg9mr1": {
     "title": "Giant-Size Defenders 1",
@@ -1920,7 +2787,11 @@
   "1776050489760_tsd8x9": {
     "title": "Amazing Spider-Man 129",
     "issue": 129.007,
-    "cert": "4595136002"
+    "cert": "4595136002",
+    "signers": [
+      "Gerry Conway",
+      "Roy Thomas"
+    ]
   },
   "1776050497974_jkt2sw": {
     "title": "Daredevil 6",
@@ -1995,20 +2866,34 @@
   },
   "20180701_151908_r9vd0t": {
     "title": "Iron Man 120",
-    "cert": "1581717019"
+    "cert": "1581717019",
+    "signers": [
+      "John Romita Jr."
+    ]
   },
   "20180701_155658_ti1sm6": {
     "series": "X-Men",
     "title": "X-Men 57",
-    "cert": "1579255003"
+    "cert": "1579255003",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "20180701_164300_fnqlfa": {
     "title": "Amazing Spider-Man 239",
-    "cert": "1579253016"
+    "cert": "1579253016",
+    "signers": [
+      "John Romita Jr."
+    ]
   },
   "20180701_164352_vbxmvf": {
-    "title": "Inhuman 1 sketch variant",
-    "cert": "1579253017"
+    "title": "Inhuman 1 sketch variant +sketch",
+    "cert": "1579253017",
+    "signers": [
+      "Ed McGuinness",
+      "Ryan Ottley",
+      "Ryan Stegman"
+    ]
   },
   "20180701_170556_vglzw0": {
     "title": "Captain America 117",
@@ -2035,7 +2920,12 @@
   },
   "20180702_134230_unaqox": {
     "title": "Inhuman 2 1:50 Cho variant",
-    "cert": "1331079010"
+    "cert": "1331079010",
+    "signers": [
+      "Frank Cho",
+      "Joe Madureira",
+      "Charles Soule"
+    ]
   },
   "20180702_134418_euqkai": {
     "title": "Inhuman 1 1:100 Manara variant",
@@ -2096,23 +2986,35 @@
   "20190426_211311_s0gbe1": {
     "title": "Amazing Spider-Man 110",
     "stan": true,
-    "cert": "1230342012"
+    "cert": "1230342012",
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "20190426_211347_om6mfv": {
     "title": "Amazing Spider-Man 97",
     "stan": true,
-    "cert": "1285427002"
+    "cert": "1285427002",
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "20190426_211644_fprx52": {
     "series": "Various Marvel titles",
     "title": "Warlock 10",
     "issue": 20,
-    "cert": "1063405009"
+    "cert": "1063405009",
+    "signers": [
+      "Jim Starlin"
+    ]
   },
   "20190426_211716_upvkdr": {
     "series": "Marvel Spotlight",
     "title": "Marvel Spotlight 1",
-    "cert": "1046053011"
+    "cert": "1046053011",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "20190426_211921_lr8c1x": {
     "title": "Fantastic Four 46",
@@ -2122,19 +3024,29 @@
   "20190426_212020_ucityi": {
     "title": "Fantastic Four 65",
     "stan": true,
-    "cert": "1150644005"
+    "cert": "1150644005",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "20190426_212237_aza0el": {
     "title": "Hulk 126 double cover",
     "stan": true,
-    "cert": "1061754001"
+    "cert": "1061754001",
+    "signers": [
+      "Lou Ferrigno",
+      "Herb Trimpe"
+    ]
   },
   "20190426_212316_fc5cgd": {
     "series": "X-Men",
     "title": "X-Men 61",
     "stan": true,
     "cert": "1113280012",
-    "issue": 61.002
+    "issue": 61.002,
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "20190426_212428_bigpwu": {
     "series": "Tales to Astonish",
@@ -2146,7 +3058,11 @@
   "20190426_212602_lqdtw1": {
     "series": "X-Men",
     "title": "X-Men 221",
-    "cert": "1120182001"
+    "cert": "1120182001",
+    "signers": [
+      "Chris Claremont",
+      "Marc Silvestri"
+    ]
   },
   "20190426_212725_ztiu7t": {
     "title": "Daredevil 40",
@@ -2164,19 +3080,28 @@
     "series": "X-Men",
     "title": "X-Men 62",
     "stan": true,
-    "cert": "1583207017"
+    "cert": "1583207017",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "20190426_213407_rhzhb1": {
     "series": "X-Men",
     "title": "X-Men 56",
     "stan": true,
-    "cert": "1583207016"
+    "cert": "1583207016",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "20190426_213505_rrdiou": {
     "series": "X-Men",
     "title": "X-Men 137",
     "stan": true,
-    "cert": "1115252017"
+    "cert": "1115252017",
+    "signers": [
+      "Chris Claremont"
+    ]
   },
   "20190426_215613_flch31": {
     "title": "Fantastic Four 97",
@@ -2186,65 +3111,108 @@
   "20190429_074919_u42qxr": {
     "series": "Deadly Hands of Kung Fu",
     "title": "Deadly Hands of Kung Fu 1",
-    "cert": "1602888004"
+    "cert": "1602888004",
+    "signers": [
+      "Neal Adams",
+      "Gerry Conway"
+    ]
   },
   "20190429_075102_anyryn": {
     "series": "Savage Tales",
     "title": "Savage Tales 1",
-    "cert": "1602888001"
+    "cert": "1602888001",
+    "signers": [
+      "Gerry Conway"
+    ]
   },
   "20190429_080039_acfhgr": {
     "title": "Daredevil 131",
-    "cert": "1602886004"
+    "cert": "1602886004",
+    "signers": [
+      "Gerry Conway"
+    ]
   },
   "20190429_080157_zoeyj6": {
     "title": "Daredevil 132 .30 variant",
-    "cert": "1602886005"
+    "cert": "1602886005",
+    "signers": [
+      "Gerry Conway"
+    ]
   },
   "20190429_081818_fnoso4": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 87",
-    "cert": "1954188001"
+    "cert": "1954188001",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "20190429_082555_nwlwgp": {
     "series": "Various Marvel titles",
     "title": "Amazing Adventures 7",
     "issue": 6,
-    "cert": "1602884019"
+    "cert": "1602884019",
+    "signers": [
+      "Neal Adams",
+      "Gerry Conway"
+    ]
   },
   "20190429_083829_znfmnq": {
     "title": "Fantastic Four 142",
-    "cert": "1602884001"
+    "cert": "1602884001",
+    "signers": [
+      "Gerry Conway"
+    ]
   },
   "20190429_134453_ffw1q4": {
     "series": "ROM",
     "title": "ROM 31",
-    "cert": "1193552001"
+    "cert": "1193552001",
+    "signers": [
+      "Sal Buscema",
+      "Al Milgrom"
+    ]
   },
   "20190429_140114_vxmrxu": {
     "title": "Inhuman 3 1:50 McGuinness variant",
-    "cert": "1954156017"
+    "cert": "1954156017",
+    "signers": [
+      "Ed McGuinness",
+      "Charles Soule"
+    ]
   },
   "20190429_143202_bgngpv": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 89",
     "cert": "1602884018",
-    "issue": 89.001
+    "issue": 89.001,
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "20190429_143247_rzqrqc": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 79",
-    "cert": "1602884014"
+    "cert": "1602884014",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "20190429_143430_wthe5p": {
     "series": "DC titles / Green Lantern",
     "title": "Green Lantern 86",
-    "cert": "1602884016"
+    "cert": "1602884016",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "20190429_143546_gyljbr": {
     "title": "Giant-Size Hulk 1 +sketch",
     "issue": 12,
-    "cert": "1324979007"
+    "cert": "1324979007",
+    "signers": [
+      "Klaus Janson"
+    ]
   },
   "20190429_145229_oqvioi": {
     "series": "Tales of Suspense",
@@ -2256,7 +3224,12 @@
   "20190429_150608_bfe1ks": {
     "series": "X-Men",
     "title": "X-Men 201",
-    "cert": "1406735001"
+    "cert": "1406735001",
+    "signers": [
+      "Chris Claremont",
+      "Whilce Portacio",
+      "Jim Shooter"
+    ]
   },
   "20190429_151213_bocu5u": {
     "title": "Fantastic Four 109",
@@ -2297,66 +3270,128 @@
     "series": "DC titles / Batman",
     "title": "Batman Odyssey 2 B/W variant",
     "issue": 8,
-    "cert": "1956059006"
+    "cert": "1956059006",
+    "signers": [
+      "Neal Adams",
+      "Michael Golden",
+      "Kevin Nowlan"
+    ]
   },
   "20231027_212159_uz4hmr": {
     "series": "X-Men",
     "title": "X-Men 97",
-    "cert": "2728912008"
+    "cert": "2728912008",
+    "signers": [
+      "Chris Claremont",
+      "Roy Thomas",
+      "Marv Wolfman"
+    ]
   },
   "20231027_212612_eyljbx": {
     "title": "Giant-Size Iron Man 1",
     "issue": 13.001,
-    "cert": "2728912004"
+    "cert": "2728912004",
+    "signers": [
+      "Larry Lieber",
+      "Marv Wolfman"
+    ]
   },
   "20231027_212933_rzvmbp": {
     "series": "Power Man & Iron Fist",
     "title": "Power Man and Iron Fist 48",
-    "cert": "2546544014"
+    "cert": "2546544014",
+    "signers": [
+      "Neal Adams",
+      "Chris Claremont",
+      "Doug Moench",
+      "Roy Thomas"
+    ]
   },
   "20231027_213257_pvr2ra": {
     "title": "Giant-Size Defenders 3",
     "issue": 9.001,
-    "cert": "2728912002"
+    "cert": "2728912002",
+    "signers": [
+      "Jim Starlin",
+      "Roy Thomas",
+      "Ron Wilson",
+      "Marv Wolfman"
+    ]
   },
   "20231027_213406_tnxpp0": {
     "series": "Various Marvel titles",
     "title": "Defenders 28",
     "issue": 11,
-    "cert": "2728912003"
+    "cert": "2728912003",
+    "signers": [
+      "Sal Buscema",
+      "Roy Thomas",
+      "Ron Wilson",
+      "Marv Wolfman"
+    ]
   },
   "20231027_213509_jbkk6i": {
     "series": "Various Marvel titles",
     "title": "Marvel Fanfare 1",
     "issue": 14,
-    "cert": "2728912001"
+    "cert": "2728912001",
+    "signers": [
+      "Neal Adams",
+      "Chris Claremont",
+      "Michael Golden",
+      "Al Milgrom",
+      "Frank Miller",
+      "Jim Shooter",
+      "Roy Thomas",
+      "Marv Wolfman"
+    ]
   },
   "20231027_213854_npoyfy": {
     "series": "DC titles / Various DC titles",
     "title": "Super-Team Family 2",
     "issue": 5,
-    "cert": "2546544012"
+    "cert": "2546544012",
+    "signers": [
+      "Neal Adams",
+      "Gerry Conway"
+    ]
   },
   "20231031_134339_ix0vwm": {
     "title": "Amazing Spider-Man 62",
     "stan": true,
-    "cert": "1230342003"
+    "cert": "1230342003",
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "20231031_134548_did6pj": {
     "title": "Amazing Spider-Man 194",
     "stan": true,
-    "cert": "2493803010"
+    "cert": "2493803010",
+    "signers": [
+      "Al Milgrom",
+      "Jim Shooter",
+      "Marv Wolfman"
+    ]
   },
   "20231031_134633_l87gvz": {
     "series": "DC titles / Superman",
     "title": "Superman 233",
-    "cert": "2493804019"
+    "cert": "2493804019",
+    "signers": [
+      "Neal Adams",
+      "Denny O'Neil"
+    ]
   },
   "20231031_134720_qvgjpe": {
     "series": "X-Men",
     "title": "X-Men 58",
     "stan": true,
-    "cert": "2493804013"
+    "cert": "2493804013",
+    "signers": [
+      "Neal Adams",
+      "Roy Thomas"
+    ]
   },
   "20231031_134809_oq2blb": {
     "title": "Journey into Mystery 124",
@@ -2366,60 +3401,101 @@
   "20231031_135851_yuzotx": {
     "title": "Amazing Spider-Man 129",
     "issue": 129.012,
-    "cert": "2493802001"
+    "cert": "2493802001",
+    "signers": [
+      "John Romita Sr.",
+      "Roy Thomas"
+    ]
   },
   "20231031_140037_semnxp": {
     "series": "DC titles / Justice League of America",
     "title": "Justice League of America 94",
     "issue": 94.002,
-    "cert": "1956061015"
+    "cert": "1956061015",
+    "signers": [
+      "Neal Adams",
+      "John Barrowman"
+    ]
   },
   "20231031_140135_agwctp": {
     "series": "DC titles / Justice League of America",
     "title": "Justice League of America 94",
     "issue": 94.001,
-    "cert": "1956062011"
+    "cert": "1956062011",
+    "signers": [
+      "Neal Adams",
+      "John Barrowman"
+    ]
   },
   "20231031_140515_bwgz56": {
     "title": "Fantastic Four 45",
-    "cert": "2493803001"
+    "cert": "2493803001",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "20231031_140611_etw6tm": {
     "series": "Marvel Premiere",
     "title": "Marvel Premiere 15",
-    "cert": "2493803008"
+    "cert": "2493803008",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "20231031_140842_vr2qsy": {
     "series": "DC titles / Justice League of America",
     "title": "Justice League of America 94",
     "issue": 94,
-    "cert": "1956062016"
+    "cert": "1956062016",
+    "signers": [
+      "Neal Adams",
+      "John Barrowman"
+    ]
   },
   "20231031_141013_puqxnn": {
     "series": "Ms. Marvel",
     "title": "Ms. Marvel 1",
     "stan": true,
-    "cert": "2493803009"
+    "cert": "2493803009",
+    "signers": [
+      "Joe Sinnott",
+      "John Romita Sr."
+    ]
   },
   "20231031_141546_i8fjmk": {
     "title": "Astonishing Tales 25",
     "cert": "2493804009",
-    "issue": 25.002
+    "issue": 25.002,
+    "signers": [
+      "Al Milgrom",
+      "George Perez",
+      "Roy Thomas"
+    ]
   },
   "20231031_141631_ogcux0": {
     "series": "X-Men",
     "title": "X-Men 25",
-    "cert": "1956056012"
+    "cert": "1956056012",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "20231031_141714_zk625d": {
     "title": "Fantastic Four 81",
-    "cert": "1956062022"
+    "cert": "1956062022",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "20231031_141752_t7ggir": {
     "series": "DC titles / Justice League of America",
     "title": "Justice League of America 94 pedigree",
     "issue": 94.003,
-    "cert": "1956062014"
+    "cert": "1956062014",
+    "signers": [
+      "Neal Adams",
+      "John Barrowman"
+    ]
   },
   "20231031_142519_cbtdx4": {
     "title": "Amazing Spider-Man 117",
@@ -2434,48 +3510,85 @@
   "20231031_143303_zpnjur": {
     "title": "Giant-Size Defenders 1",
     "issue": 7.001,
-    "cert": "2536849017"
+    "cert": "2536849017",
+    "signers": [
+      "Sal Buscema",
+      "Al Milgrom",
+      "John Romita Sr.",
+      "Jim Starlin"
+    ]
   },
   "20231031_143356_ublygx": {
     "series": "DC titles / New Teen Titans",
     "title": "New Teen Titans 2",
-    "cert": "2502773001"
+    "cert": "2502773001",
+    "signers": [
+      "George Perez",
+      "Marv Wolfman"
+    ]
   },
   "20231031_143530_j4xfv1": {
     "title": "Fantastic Four 86",
     "stan": true,
     "cert": "2548359006",
-    "issue": 86.001
+    "issue": 86.001,
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "20231031_143623_nmv0a5": {
     "title": "Hulk Annual 5",
-    "cert": "2548362012"
+    "cert": "2548362012",
+    "signers": [
+      "Sal Buscema",
+      "Chris Claremont",
+      "Lou Ferrigno",
+      "John Romita Sr."
+    ]
   },
   "20231031_143708_m2rnhf": {
     "title": "Amazing Spider-Man 75",
     "stan": true,
-    "cert": "2548359001"
+    "cert": "2548359001",
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "20231031_143932_ipu5em": {
     "series": "Tales to Astonish",
     "title": "Tales to Astonish 54",
-    "cert": "2548360017"
+    "cert": "2548360017",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "20231031_144205_qimn5z": {
     "title": "Fantastic Four 64",
-    "cert": "2548359005"
+    "cert": "2548359005",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "20231031_144253_dll9xm": {
     "title": "Fantastic Four 108",
     "stan": true,
     "cert": "2548360019",
-    "issue": 108.002
+    "issue": 108.002,
+    "signers": [
+      "Joe Sinnott",
+      "John Romita Sr."
+    ]
   },
   "20231031_144608_awrcrv": {
     "series": "New Mutants Annual",
     "title": "New Mutants Annual 2",
     "stan": true,
-    "cert": "1150634040"
+    "cert": "1150634040",
+    "signers": [
+      "Chris Claremont",
+      "Alan Davis",
+      "Jim Shooter"
+    ]
   },
   "20240618_100658_te9jak": {
     "title": "Amazing Spider-Man 81",
@@ -2524,7 +3637,11 @@
   "20250623_115618_jilqtn": {
     "title": "Amazing Spider-Man 300",
     "stan": true,
-    "cert": "1366461001"
+    "cert": "1366461001",
+    "signers": [
+      "Todd McFarlane",
+      "David Michelinie"
+    ]
   },
   "20250623_115716_wu1ck2": {
     "series": "Strange Tales",
@@ -2560,70 +3677,127 @@
     "series": "Ms. Marvel",
     "title": "Ms. Marvel 18",
     "stan": true,
-    "cert": "1195941004"
+    "cert": "1195941004",
+    "signers": [
+      "Chris Claremont"
+    ]
   },
   "20250702_171505_cx3060": {
     "title": "Avengers 13",
-    "cert": "2582841018"
+    "cert": "2582841018",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "20250702_171552_squxkd": {
     "title": "Iron Man 6",
-    "cert": "2582841019"
+    "cert": "2582841019",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "20250702_171639_qkuxpb": {
     "title": "Avengers 79",
-    "cert": "2582841020"
+    "cert": "2582841020",
+    "signers": [
+      "Larry Lieber",
+      "Tom Palmer",
+      "Roy Thomas"
+    ]
   },
   "20250702_171728_xraa65": {
     "title": "Avengers 79",
-    "cert": "2582841021"
+    "cert": "2582841021",
+    "signers": [
+      "Larry Lieber",
+      "Tom Palmer",
+      "Roy Thomas"
+    ]
   },
   "20250702_172353_qmopez": {
     "title": "Hulk 162",
-    "cert": "4465824002"
+    "cert": "4465824002",
+    "signers": [
+      "Steve Englehart",
+      "Roy Thomas"
+    ]
   },
   "20250702_172434_rbmnms": {
     "title": "Journey into Mystery 100",
-    "cert": "2582841009"
+    "cert": "2582841009",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "20250702_172540_tstb8r": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 94",
-    "cert": "2582841010"
+    "cert": "2582841010",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "20250702_172748_dz8hoi": {
     "series": "Tales of Suspense",
     "title": "Tales of Suspense 94",
-    "cert": "2582841011"
+    "cert": "2582841011",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "20250702_172911_nzezov": {
     "title": "Iron Man 103 .35 variant",
-    "cert": "2582841013"
+    "cert": "2582841013",
+    "signers": [
+      "Larry Lieber",
+      "George Perez"
+    ]
   },
   "20250702_173035_pil4ie": {
     "title": "Iron Man 11",
-    "cert": "2582841016"
+    "cert": "2582841016",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "20250702_173125_hfsjws": {
     "title": "Iron Man 89 .30 variant",
-    "cert": "2582841017"
+    "cert": "2582841017",
+    "signers": [
+      "Larry Lieber",
+      "Jim Starlin"
+    ]
   },
   "20250702_173209_t0kloj": {
     "title": "Iron Man 86",
-    "cert": "2582841004"
+    "cert": "2582841004",
+    "signers": [
+      "Larry Lieber",
+      "Marv Wolfman"
+    ]
   },
   "20250702_173558_qswyg3": {
     "title": "Iron Man 86 .30 variant",
-    "cert": "2582841003"
+    "cert": "2582841003",
+    "signers": [
+      "Larry Lieber",
+      "Marv Wolfman"
+    ]
   },
   "20250702_173637_e35or8": {
     "title": "Journey into Mystery 119",
-    "cert": "2582841001"
+    "cert": "2582841001",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "20250702_173712_djjo6c": {
     "series": "X-Men",
     "title": "X-Men 45",
-    "cert": "2582841002"
+    "cert": "2582841002",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "20250829_090020_stcpzn": {
     "title": "Avengers 74",
@@ -2654,7 +3828,10 @@
   "20251210_100728_yc9my4": {
     "series": "Ms. Marvel",
     "title": "Ms. Marvel 18",
-    "cert": "2533285002"
+    "cert": "2533285002",
+    "signers": [
+      "Chris Claremont"
+    ]
   },
   "20260205_121114_z55t1l": {
     "series": "X-Men",
@@ -2663,7 +3840,11 @@
   },
   "20260228_092626_l2vphy": {
     "title": "Amazing Spider-Man 117",
-    "cert": "2828834001"
+    "cert": "2828834001",
+    "signers": [
+      "Gerry Conway",
+      "Roy Thomas"
+    ]
   },
   "20260228_104650_gfouag": {
     "title": "Astonishing Tales 12",
@@ -2690,7 +3871,10 @@
   },
   "20260402_114436_jnlf5u": {
     "title": "Logan's Run 6 .35 variant",
-    "cert": "3995952007"
+    "cert": "3995952007",
+    "signers": [
+      "Terry Austin"
+    ]
   },
   "20260421_100059_djtqvv": {
     "title": "Amazing Spider-Man 98",
@@ -2750,29 +3934,56 @@
   "20260602_223010_ege6a7": {
     "series": "Marvel Spotlight",
     "title": "Marvel Spotlight 29 .30 variant",
-    "cert": "4561384001"
+    "cert": "4561384001",
+    "signers": [
+      "Al Milgrom",
+      "Doug Moench",
+      "Don Perlin",
+      "Marv Wolfman"
+    ]
   },
   "20260602_223117_grnmax": {
     "series": "Various Marvel titles",
     "title": "Vengeance of the Moon Knight 1 Alex Ross variant",
     "issue": 19,
-    "cert": "4561384004"
+    "cert": "4561384004",
+    "signers": [
+      "Doug Moench",
+      "Don Perlin",
+      "Joe Quesada"
+    ]
   },
   "20260602_223423_ivstl9": {
     "series": "Various Marvel titles",
     "title": "Web of Spider-Man 119",
     "issue": 21,
-    "cert": "4410051004"
+    "cert": "4410051004",
+    "signers": [
+      "Gerry Conway",
+      "Tom DeFalco",
+      "Randy Emberlin",
+      "Terry Kavanagh",
+      "Howard Mackie"
+    ]
   },
   "20260602_231422_cxz9fh": {
     "series": "X-Men",
     "title": "X-Men 96",
-    "cert": "4561384002"
+    "cert": "4561384002",
+    "signers": [
+      "Sal Buscema",
+      "Chris Claremont",
+      "Roy Thomas",
+      "Marv Wolfman"
+    ]
   },
   "20260602_231507_tqk9hx": {
     "series": "Young Avengers",
     "title": "Young Avengers 1",
-    "cert": "4561384003"
+    "cert": "4561384003",
+    "signers": [
+      "Joe Quesada"
+    ]
   },
   "20260603_111144_mrg9rj": {
     "series": "Strange Tales",
@@ -2791,38 +4002,67 @@
   },
   "20260625_075923_fb7zag": {
     "title": "Fantastic Four 211 Newsstand edition",
-    "cert": "2491055023"
+    "cert": "2491055023",
+    "signers": [
+      "Marv Wolfman"
+    ]
   },
   "ASM_115_CGC_9.6_SSx3_front_cover_b3i1ab": {
     "title": "Amazing Spider-Man 115",
     "grade": "",
-    "cert": "1592114016"
+    "cert": "1592114016",
+    "signers": [
+      "Gerry Conway",
+      "John Romita Sr.",
+      "Roy Thomas"
+    ]
   },
   "ASM_129_CGC_9.4_SSx4_front_cover_qypznc": {
     "title": "Amazing Spider-Man 129",
     "grade": "",
     "issue": 129.011,
     "stan": true,
-    "cert": "1575086001"
+    "cert": "1575086001",
+    "signers": [
+      "Gerry Conway",
+      "John Romita Sr.",
+      "Roy Thomas"
+    ]
   },
   "ASM_195_CGC_9.8_SSx2_front_cover_slguxx": {
     "title": "Amazing Spider-Man 195",
     "grade": "",
-    "cert": "1429656005"
+    "cert": "1429656005",
+    "signers": [
+      "Al Milgrom",
+      "Marv Wolfman"
+    ]
   },
   "ASM_299_9.8_SSx4_front_cover_g0bebs": {
     "grade": "",
     "title": "Amazing Spider-Man 299",
-    "cert": "2536516001"
+    "cert": "2536516001",
+    "signers": [
+      "Tom DeFalco",
+      "Todd McFarlane",
+      "Bob McLeod",
+      "David Michelinie"
+    ]
   },
   "ASM_50_front_sx2aes": {
     "title": "Amazing Spider-Man 50",
-    "cert": "1575086002"
+    "cert": "1575086002",
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "ASM_91_CGC_9.6_SS_front_cover_bxunqs": {
     "title": "Amazing Spider-Man 91",
     "grade": "",
-    "cert": "2493621006"
+    "cert": "2493621006",
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "ASM_91_CGC_9.8_front_cover_jabbfk": {
     "title": "Amazing Spider-Man 91",
@@ -2848,12 +4088,19 @@
   "Deadly_Hands_Kung_Fu_23_CGC_9.6_SSx2_2_front_cover_ohcymo": {
     "title": "Deadly Hands of Kung Fu 23",
     "grade": "",
-    "cert": "2502730004"
+    "cert": "2502730004",
+    "signers": [
+      "Chris Claremont",
+      "Rudy Nebres"
+    ]
   },
   "Dealy_Hands_Kung_Fu_23_2_CGC_9.6_SS_front_cover_vydd2g": {
     "title": "Deadly Hands of Kung Fu 23",
     "grade": "",
-    "cert": "2493886001"
+    "cert": "2493886001",
+    "signers": [
+      "Chris Claremont"
+    ]
   },
   "F._Four_48_CGC_8.5_front_cover_jobjoh": {
     "title": "Fantastic Four 48",
@@ -2869,7 +4116,10 @@
     "title": "Fantastic Four 22",
     "grade": "",
     "cert": "1956064001",
-    "issue": 22.0
+    "issue": 22.0,
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Fantastic_Four_19_ss_Stan_Lee_front_udosft": {
     "title": "Fantastic Four 19",
@@ -2879,23 +4129,36 @@
   },
   "Fantastic_Four_Ann_2_front_cover_cmlbws": {
     "title": "Fantastic Four Annual 2 Canadian variant",
-    "cert": "2548359007"
+    "cert": "2548359007",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "Fantastic_Four_Ann_3_Canadian_Variant_front_cover_mvgb1o": {
     "title": "Fantastic Four Annual 3 Canadian variant",
-    "cert": "2493804008"
+    "cert": "2493804008",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "G-S_Cap_t_America_1_CGC_9.6_SSx2_front_cover_fycdpx": {
     "title": "Giant-Size Captain America 1",
     "grade": "",
     "issue": 3,
-    "cert": "1429657009"
+    "cert": "1429657009",
+    "signers": [
+      "John Romita Sr.",
+      "Marv Wolfman"
+    ]
   },
   "G-S_Cap_t_Marvel_1_CGC_9.6_SS_front_cover_zom3eq": {
     "title": "Giant-Size Captain Marvel 1",
     "grade": "",
     "issue": 6,
-    "cert": "2536847007"
+    "cert": "2536847007",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "G-S_Iron_Man_1_front_cover_jnn8nb": {
     "title": "Giant-Size Iron Man 1",
@@ -2916,34 +4179,61 @@
     "title": "Giant-Size Super-Villain Team-Up 1",
     "grade": "",
     "issue": 25.003,
-    "cert": "2536847006"
+    "cert": "2536847006",
+    "signers": [
+      "Larry Lieber",
+      "Joe Sinnott",
+      "Roy Thomas",
+      "Ron Wilson"
+    ]
   },
   "G-S_Thor_1_CGC_9.6_SSx2_front_cover_khfafz": {
     "title": "Giant-Size Thor 1",
     "grade": "",
     "issue": 28,
-    "cert": "2548362006"
+    "cert": "2548362006",
+    "signers": [
+      "Joe Sinnott",
+      "Marv Wolfman"
+    ]
   },
   "G-Size_Avengers_2_CGC_9.6_SS_x4_front_cover_oiufo1": {
     "title": "Giant-Size Avengers 2",
     "grade": "",
     "issue": 2,
-    "cert": "2536849019"
+    "cert": "2536849019",
+    "signers": [
+      "Steve Englehart",
+      "John Romita Sr.",
+      "Roy Thomas",
+      "Ron Wilson"
+    ]
   },
   "GS_Spider-Man_4_front_vj3ong": {
     "title": "Giant-Size Spider-Man 4",
     "issue": 20,
-    "cert": "2073878007"
+    "cert": "2073878007",
+    "signers": [
+      "Marv Wolfman"
+    ]
   },
   "Giant_Size_Avengers_2_Front_qreho0": {
     "title": "Giant-Size Avengers 2",
     "issue": 1,
-    "cert": "1429654018"
+    "cert": "1429654018",
+    "signers": [
+      "John Romita Sr.",
+      "Roy Thomas",
+      "Ron Wilson"
+    ]
   },
   "IronMan_Sub-Mariner_1_CGC_9.2_SS_front_cover_gyk78y": {
     "title": "Iron Man and Sub-Mariner 1",
     "grade": "",
-    "cert": "2493804014"
+    "cert": "2493804014",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "JIM_113_CGC_9.4_SS_front_cover_fqfem9": {
     "title": "Journey into Mystery 113",
@@ -2953,28 +4243,49 @@
   },
   "Logan_s_Run_6_SSx2_variant_front_p3htlv": {
     "title": "Logan's Run 6 .35 variant",
-    "cert": "1429655002"
+    "cert": "1429655002",
+    "signers": [
+      "Paul Gulacy",
+      "Mike Zeck"
+    ]
   },
   "Amazing_Spiderman_300_front_q1x56k": {
     "title": "Amazing Spider-Man 300",
     "stan": true,
-    "cert": "2536507001"
+    "cert": "2536507001",
+    "signers": [
+      "Tom DeFalco",
+      "Todd McFarlane",
+      "David Michelinie"
+    ]
   },
   "Blackbolt_1_front_xmi1uj": {
     "title": "Black Bolt 1",
     "series": "Various Marvel titles",
     "issue": 7,
-    "cert": "1602886003"
+    "cert": "1602886003",
+    "signers": [
+      "Neal Adams",
+      "Gerry Conway"
+    ]
   },
   "Green_lantern_81_front_cover_pre8jp": {
     "title": "Green Lantern 81",
     "cert": "1956061013",
-    "issue": 81.002
+    "issue": 81.002,
+    "signers": [
+      "Neal Adams",
+      "Denny O'Neil"
+    ]
   },
   "Gr_Lantern_84_CGC_9.4_SSx2_front_cover_wuemhm": {
     "title": "Green Lantern 84",
     "grade": "",
-    "cert": "1956062007"
+    "cert": "1956062007",
+    "signers": [
+      "Neal Adams",
+      "Denny O'Neil"
+    ]
   },
   "Hulk_Ann_5_CGC_9.8_SS_front_cover_dh8uef": {
     "title": "Hulk Annual 5",
@@ -2984,121 +4295,209 @@
   "M._Spotlight_28_CGC_9.6_SSx2_front_cover_f3mdvc": {
     "title": "Marvel Spotlight 28",
     "grade": "",
-    "cert": "1592114003"
+    "cert": "1592114003",
+    "signers": [
+      "Doug Moench",
+      "Don Perlin"
+    ]
   },
   "M._Premiere_47_CGC_9.8_SSx2_front_cover_r0quek": {
     "title": "Marvel Premiere 47",
     "grade": "",
     "stan": true,
-    "cert": "1328680004"
+    "cert": "1328680004",
+    "signers": [
+      "Bob Layton"
+    ]
   },
   "Marvel_preview_1_front_m4noxk": {
     "title": "Marvel Preview 1",
-    "cert": "1602888003"
+    "cert": "1602888003",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "Ninja_Sxroll_1_CGC_9.6_SSx3_1_front_cover_bu7hek": {
     "title": "Ninja Scroll 1",
     "series": "Misc titles",
     "grade": "",
     "issue": 2.001,
-    "cert": "3889208001"
+    "cert": "3889208001",
+    "signers": [
+      "Jim Lee",
+      "Alex Sinclair",
+      "Scott Williams"
+    ]
   },
   "Strange_tales_160_CGC_9.4_front_cover_dgcnhe": {
     "title": "Strange Tales 160",
     "grade": "",
-    "cert": "2548360016"
+    "cert": "2548360016",
+    "signers": [
+      "Jim Steranko"
+    ]
   },
   "Strange_tales_147_CGC_9.8_SS_front_cover_v1qqbz": {
     "title": "Strange Tales 147",
     "grade": "",
-    "cert": "2536849012"
+    "cert": "2536849012",
+    "signers": [
+      "Benedict Wong"
+    ]
   },
   "Strange_tales_166_CGC_9.4_SSx2_front_cover_d6l1xy": {
     "title": "Strange Tales 166",
     "grade": "",
-    "cert": "2548360021"
+    "cert": "2548360021",
+    "signers": [
+      "Joe Sinnott",
+      "Jim Steranko"
+    ]
   },
   "T._O._S_54_CGC_9.0_SS_front_cover_a6btph": {
     "title": "Tales of Suspense 54",
     "grade": "",
-    "cert": "2493804004"
+    "cert": "2493804004",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "TOS_56_CGC_9.0_SS_2548359009_osdhr2": {
     "title": "Tales of Suspense 56",
     "grade": "",
-    "cert": "2548359009"
+    "cert": "2548359009",
+    "signers": [
+      "Larry Lieber"
+    ]
   },
   "T._T._A_93_CGC_9.0_SS_front_cover_hrqfsv": {
     "title": "Tales to Astonish 93",
     "grade": "",
-    "cert": "2493621005"
+    "cert": "2493621005",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "TTA_94_CGC_9.4_SS_front_cover_blbwvm": {
     "title": "Tales to Astonish 94",
     "grade": "",
-    "cert": "1592114010"
+    "cert": "1592114010",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "TOTTitans_44_CGC_9.8_SS_front_cover_alwifv": {
     "title": "Tales of the Teen Titans 44",
     "grade": "",
-    "cert": "1592114013"
+    "cert": "1592114013",
+    "signers": [
+      "George Perez"
+    ]
   },
   "X-Men_193_CGC_9.8_SSx2_1586500017_front_cover_lcfvto": {
     "title": "X-Men 193",
     "grade": "",
     "stan": true,
-    "cert": "1586500017"
+    "cert": "1586500017",
+    "signers": [
+      "Chris Claremont"
+    ]
   },
   "Marvel_Preview_11_front_fmhokx": {
     "title": "Marvel Preview 11 variant",
-    "cert": "1585842001"
+    "cert": "1585842001",
+    "signers": [
+      "Chris Claremont",
+      "Jim Starlin"
+    ]
   },
   "MSHSecret_Wars_8_CGC_9.6_SSx3_CAD_VAR_front_cover_db9sbs": {
     "title": "Marvel Super Heroes Secret Wars 8 Canadian variant",
     "grade": "",
-    "cert": "3703778001"
+    "cert": "3703778001",
+    "signers": [
+      "John Beatty",
+      "Jim Shooter",
+      "Mike Zeck"
+    ]
   },
   "New_Mutants_26_Canadian_Variant_front_cover_l3f8fl": {
     "title": "New Mutants 26 Canadian variant",
-    "cert": "2546544015"
+    "cert": "2546544015",
+    "signers": [
+      "Chris Claremont",
+      "Bob McLeod",
+      "Jim Shooter",
+      "Bill Sienkiewicz",
+      "Roy Thomas"
+    ]
   },
   "Ninja_Scroll_1_CGC_9.8_SSx3_front_cover_nnlvdp": {
     "series": "Misc titles",
     "grade": "",
     "issue": 2,
     "title": "Ninja Scroll 1",
-    "cert": "3889208005"
+    "cert": "3889208005",
+    "signers": [
+      "Jim Lee",
+      "Alex Sinclair",
+      "Scott Williams"
+    ]
   },
   "Ninja_Scroll_2_CGC_9.6_SSx3_front_cover_j9px5i": {
     "series": "Misc titles",
     "grade": "",
     "issue": 3,
     "title": "Ninja Scroll 2",
-    "cert": "3889208007"
+    "cert": "3889208007",
+    "signers": [
+      "Jim Lee",
+      "Alex Sinclair",
+      "Scott Williams"
+    ]
   },
   "Ninja_Scroll_3_CGC_9.8_SSx3_3_front_cover_lsdd2l": {
     "series": "Misc titles",
     "title": "Ninja Scroll 3",
     "grade": "",
     "issue": 4,
-    "cert": "3889208012"
+    "cert": "3889208012",
+    "signers": [
+      "Jim Lee",
+      "Alex Sinclair",
+      "Scott Williams"
+    ]
   },
   "Ninja_Scroll_3_CGC_9.8_SSx3_2_front_cover_knfgfj": {
     "series": "Misc titles",
     "title": "Ninja Scroll 3",
     "grade": "",
     "issue": 4.001,
-    "cert": "3889208011"
+    "cert": "3889208011",
+    "signers": [
+      "Jim Lee",
+      "Alex Sinclair",
+      "Scott Williams"
+    ]
   },
   "Nova_1_CGC_9.8_SSx2_1_front_cover_sjbcwn": {
     "title": "Nova 1",
     "grade": "",
-    "cert": "2073878003"
+    "cert": "2073878003",
+    "signers": [
+      "Joe Sinnott",
+      "Marv Wolfman"
+    ]
   },
   "Super_Villain_T-UP_5_CGC_9.6_SSx3.30_var_front_cover_znwh78": {
     "title": "Super-Villain Team-Up 5 .30 variant",
     "grade": "",
-    "cert": "2493621002"
+    "cert": "2493621002",
+    "signers": [
+      "Steve Englehart",
+      "Don Perlin",
+      "Marv Wolfman"
+    ]
   },
   "X-Men_Blue_1_CGC_9.8_SS_front_cover_sx6cdj": {
     "series": "X-Men",
@@ -3118,73 +4517,124 @@
     "grade": "",
     "cert": "1405996010",
     "series": "DC titles / Batman",
-    "issue": 7
+    "issue": 7,
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "Batman_Vengeance_of_Bane_I_CGC_9.8_SSx3_front_cover_ut9uhv": {
     "title": "Batman Vengeance of Bane 1",
     "series": "DC titles / Batman",
     "grade": "",
     "cert": "1112905001",
-    "issue": 10
+    "issue": 10,
+    "signers": [
+      "Chuck Dixon",
+      "Glenn Fabry",
+      "Graham Nolan"
+    ]
   },
   "N._T._Titans_2_CGC_9.8_SS_front_cover_uckibe": {
     "title": "New Teen Titans 2 Newsstand edition",
     "series": "DC titles / New Teen Titans",
     "grade": "",
-    "cert": "1429655001"
+    "cert": "1429655001",
+    "signers": [
+      "Marv Wolfman"
+    ]
   },
   "Shazam_1_2_CGC_9.6_SS_O_Neil_front_cover_kvmijg": {
     "title": "Shazam 1",
     "series": "DC titles / Shazam",
     "grade": "",
     "issue": 1.004,
-    "cert": "1956061001"
+    "cert": "1956061001",
+    "signers": [
+      "Denny O'Neil"
+    ]
   },
   "Shazam_1_CGC_9.6_SS_O_Neil_1_front_cover_h4o26u": {
     "title": "Shazam 1",
     "series": "DC titles / Shazam",
     "grade": "",
     "issue": 1.003,
-    "cert": "1956061007"
+    "cert": "1956061007",
+    "signers": [
+      "Denny O'Neil"
+    ]
   },
   "Captain_America_286_Front_cover_yaact4": {
     "title": "Captain America 286 Canadian variant",
-    "cert": "1429657004"
+    "cert": "1429657004",
+    "signers": [
+      "John Beatty",
+      "Mike Zeck"
+    ]
   },
   "Captain_America_275_front_cover_djtg38": {
     "title": "Captain America 275 Canadian variant",
-    "cert": "1429657001"
+    "cert": "1429657001",
+    "signers": [
+      "John Beatty",
+      "Mike Zeck"
+    ]
   },
   "Daredevil_5_v2_front_cover_rb9pea": {
     "title": "Daredevil 5 (v2)",
     "series": "Daredevil",
     "issue": 1001,
-    "cert": "2582838006"
+    "cert": "2582838006",
+    "signers": [
+      "Jimmy Palmiotti"
+    ]
   },
   "Daredevil_5_variant_front_cover_kg32x9": {
     "title": "Daredevil 5 (v2) variant",
     "series": "Daredevil",
     "issue": 1002,
-    "cert": "2582838004"
+    "cert": "2582838004",
+    "signers": [
+      "Jimmy Palmiotti"
+    ]
   },
   "Inhuman_1_SC_var_CGC_9.8_SSx4_lobj6h": {
     "title": "Inhuman 1 1:75 Campbell variant",
     "grade": "",
-    "cert": "1277165026"
+    "cert": "1277165026",
+    "signers": [
+      "Scott Campbell",
+      "Joe Madureira",
+      "Nei Ruffino",
+      "Charles Soule"
+    ]
   },
   "Journey_into_Mystery_112_CGC_9.2_SS_di00ew": {
     "grade": "",
     "stan": true,
-    "cert": "1593454003"
+    "cert": "1593454003",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Ms._Marvel_1_CGC_9.6_SSx4_m3trw0": {
     "grade": "",
     "stan": true,
-    "cert": "1145717003"
+    "cert": "1145717003",
+    "signers": [
+      "Gerry Conway",
+      "Joe Sinnott",
+      "John Romita Sr."
+    ]
   },
   "New_Mutants_16_CGC_9.8_SSx4_lfuwmb": {
     "grade": "",
-    "cert": "1331696008"
+    "cert": "1331696008",
+    "signers": [
+      "Sal Buscema",
+      "Chris Claremont",
+      "Bob McLeod",
+      "Jim Shooter"
+    ]
   },
   "Tales_of_Suspense_54_CGC_8.5_SS_fsspbu": {
     "grade": "",
@@ -3222,38 +4672,63 @@
   },
   "Avengers_38_CGC_9.4_SS_front_cover_exyygn": {
     "grade": "",
-    "cert": "1592114009"
+    "cert": "1592114009",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Avengers_46_CGC_9.6_SS_front_cover_nv3aid": {
     "grade": "",
-    "cert": "2536849003"
+    "cert": "2536849003",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Avengers_50_CGC_9.4_SSx2_front_cover_r4ltvq": {
     "grade": "",
     "stan": true,
-    "cert": "2493621009"
+    "cert": "2493621009",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Avengers_57_CGC_9.4_front_cover_beawgh": {
     "grade": "",
-    "cert": "2493803007"
+    "cert": "2493803007",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Avengers_60_CGC_9.6_SSx2_front_cover_whp0qo": {
     "grade": "",
     "stan": true,
-    "cert": "2493621003"
+    "cert": "2493621003",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Avengers_63_CGC_9.6_SS_front_cover_c8n9vo": {
     "grade": "",
-    "cert": "2536849005"
+    "cert": "2536849005",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Avengers_68_CGC_9.6_SSx2_front_cover_fezrtp": {
     "grade": "",
     "stan": true,
-    "cert": "2493621004"
+    "cert": "2493621004",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Avengers_68_CGC_9.6_SSx2_front_cover_zejxsk": {
     "grade": "",
-    "cert": "2536849011"
+    "cert": "2536849011",
+    "signers": [
+      "Sal Buscema",
+      "Roy Thomas"
+    ]
   },
   "Daredevil_12_CGC_8.5_SS_front_cover_cf4yt4": {
     "grade": "",
@@ -3267,25 +4742,39 @@
   },
   "Daredevil_81_CGC_9.6_SS_mzqolt": {
     "grade": "",
-    "cert": "2679059009"
+    "cert": "2679059009",
+    "signers": [
+      "Gerry Conway"
+    ]
   },
   "Dazzler_1_Pr_Error_var_CGC_9.8_SS_isquzq": {
     "grade": "",
     "title": "Dazzler 1 print error variant",
     "series": "Various Marvel titles",
     "issue": 10,
-    "cert": "1579244001"
+    "cert": "1579244001",
+    "signers": [
+      "John Romita Jr."
+    ]
   },
   "Batman_Family_6_CGC_9.4_SS_arxidr": {
     "grade": "",
     "cert": "2728944011",
     "title": "Batman Family 6",
     "series": "DC titles / Batman",
-    "issue": 5
+    "issue": 5,
+    "signers": [
+      "Elliot Maggin"
+    ]
   },
   "DC_Comics_Presents_26_CGC_9.8_SSx3_front_cover_bipkce": {
     "grade": "",
-    "cert": "2502773005"
+    "cert": "2502773005",
+    "signers": [
+      "George Perez",
+      "Jim Starlin",
+      "Marv Wolfman"
+    ]
   },
   "DC_Comics_Presents_27_CGC_9.8_Front_cover_qem1rl": {
     "grade": "",
@@ -3295,38 +4784,64 @@
     "grade": "",
     "cert": "1579247001",
     "title": "Green Lantern 76",
-    "issue": 76.0
+    "issue": 76.0,
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "Green_Lantern_89_CGC_9.8_SS_hvqcqz": {
     "grade": "",
     "cert": "2682890009",
     "title": "Green Lantern 89",
-    "issue": 89.0
+    "issue": 89.0,
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "Superman_249_CGC_9.6_SS_xrrpwk": {
     "grade": "",
-    "cert": "1405994015"
+    "cert": "1405994015",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "Godzilla_1_CGC_9.8_SS_hwmv4v": {
     "grade": "",
-    "cert": "0950617003"
+    "cert": "0950617003",
+    "signers": [
+      "Herb Trimpe"
+    ]
   },
   "Hero_for_Hire_1_CGC_9.2_SS_front_cover_snldff": {
     "grade": "",
-    "cert": "2493802002"
+    "cert": "2493802002",
+    "signers": [
+      "John Romita Sr."
+    ]
   },
   "Iron_Man_170_CGC_9.8_SSx3_front_cover_fec3bp": {
     "grade": "",
     "title": "Iron Man 170 Canadian variant",
-    "cert": "2493801008"
+    "cert": "2493801008",
+    "signers": [
+      "Denny O'Neil",
+      "Bob Sharen",
+      "Jim Shooter"
+    ]
   },
   "X-Men_221_CGC_9.8_SS_front_cover_abbmii": {
     "grade": "",
-    "cert": "1150038003"
+    "cert": "1150038003",
+    "signers": [
+      "Marc Silvestri"
+    ]
   },
   "X-Men_222_CGC_9.8_SS_front_cover_nubqnt": {
     "grade": "",
-    "cert": "1150038004"
+    "cert": "1150038004",
+    "signers": [
+      "Marc Silvestri"
+    ]
   },
   "Amazing_Spider-Man_129_qsqqrs": {
     "title": "Amazing Spider-Man 129",
@@ -3352,7 +4867,11 @@
     "grade": "",
     "series": "DC titles / Green Lantern",
     "cert": "1117841005",
-    "issue": 81.0
+    "issue": 81.0,
+    "signers": [
+      "Neal Adams",
+      "Denny O'Neil"
+    ]
   },
   "X-Men_61_mrsg5x": {
     "title": "X-Men 61",
@@ -3378,13 +4897,19 @@
     "title": "Man-Thing 1",
     "series": "Various Marvel titles",
     "issue": 13,
-    "cert": "2546543006"
+    "cert": "2546543006",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Booster_Gold_1_Canadian_variant_front_tzaylj": {
     "title": "Booster Gold 1 Canadian variant",
     "series": "DC titles / Various DC titles",
     "issue": 1,
-    "cert": "1429656009"
+    "cert": "1429656009",
+    "signers": [
+      "Dan Jurgens"
+    ]
   },
   "Fantastic_Four_59_ewfhbd": {
     "title": "Fantastic Four 59",
@@ -3423,7 +4948,10 @@
     "series": "Amazing Spider-Man",
     "issue": 1001,
     "stan": true,
-    "cert": "1236376022"
+    "cert": "1236376022",
+    "signers": [
+      "Neal Adams"
+    ]
   },
   "Avengers_71_ghbwcq": {
     "title": "Avengers 71",
@@ -3473,7 +5001,12 @@
     "cert": "1970369016"
   },
   "Astonishing_Tales_12_front_ejisrg": {
-    "cert": "1956056014"
+    "cert": "1956056014",
+    "signers": [
+      "Neal Adams",
+      "Gerry Conway",
+      "Roy Thomas"
+    ]
   },
   "Avengers_24_front_cover_vvwl4m": {
     "cert": "4466397006",
@@ -3481,29 +5014,56 @@
     "issue": 24.0
   },
   "Avengers_112_front_aiusjq": {
-    "cert": "2536849013"
+    "cert": "2536849013",
+    "signers": [
+      "Steve Englehart",
+      "Roy Thomas"
+    ]
   },
   "Batman_Odyssey_1_front_cover_g8rcet": {
     "cert": "1956059009",
     "title": "Batman Odyssey 1",
     "series": "DC titles / Batman",
-    "issue": 6
+    "issue": 6,
+    "signers": [
+      "Neal Adams",
+      "Michael Golden",
+      "Kevin Nowlan"
+    ]
   },
   "Daredevil_232_Canadian_variant_front_e4uv29": {
-    "cert": "3810133001"
+    "cert": "3810133001",
+    "signers": [
+      "Frank Miller"
+    ]
   },
   "Doctor_Strange_178_front_naf5gk": {
     "stan": true,
-    "cert": "2728927003"
+    "cert": "2728927003",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Doctor_Strange_169_front_gxynwq": {
-    "cert": "2493804017"
+    "cert": "2493804017",
+    "signers": [
+      "Roy Thomas"
+    ]
   },
   "Fantastic_Four_164_pedigree_front_cover_xlfcf5": {
-    "cert": "2073878015"
+    "cert": "2073878015",
+    "signers": [
+      "George Perez",
+      "Joe Sinnott",
+      "Roy Thomas",
+      "Marv Wolfman"
+    ]
   },
   "Fantastic_Four_Annual_6_front_cover_pylvqd": {
-    "cert": "2493804006"
+    "cert": "2493804006",
+    "signers": [
+      "Joe Sinnott"
+    ]
   },
   "Fantastic_Four_19_Front_qfkwkg": {
     "cert": "1479072003",
@@ -3513,29 +5073,56 @@
   "Journey_into_Mystery_Annual_1_front_ux2jut": {
     "cert": "2493804010",
     "title": "Journey into Mystery Annual 1",
-    "issue": 1.002
+    "issue": 1.002,
+    "signers": [
+      "Larry Lieber",
+      "Joe Sinnott"
+    ]
   },
   "Marvel_Preview_2_front_cw3qy8": {
-    "cert": "2728914001"
+    "cert": "2728914001",
+    "signers": [
+      "Gerry Conway",
+      "Marv Wolfman"
+    ]
   },
   "Marvel_Preview_7_front_nvi0zk": {
-    "cert": "2502730003"
+    "cert": "2502730003",
+    "signers": [
+      "Chris Claremont",
+      "Keith Giffen"
+    ]
   },
   "Marvel_Preview_4_front_dxhhtf": {
-    "cert": "1954155001"
+    "cert": "1954155001",
+    "signers": [
+      "Gerry Conway",
+      "Bob McLeod"
+    ]
   },
   "Marvel_Spotlight_6_front_istwzo": {
     "cert": "3840683005",
     "title": "Marvel Spotlight 6 (v2)",
     "series": "Marvel Spotlight",
-    "issue": 1002
+    "issue": 1002,
+    "signers": [
+      "Doug Moench",
+      "Joe Rubinstein",
+      "Jim Shooter"
+    ]
   },
   "Nova_1_front_d5fhkb": {
     "stan": true,
     "cert": "1193062008"
   },
   "Savage_Tales_1_front_gzduj5": {
-    "cert": "2683006001"
+    "cert": "2683006001",
+    "signers": [
+      "Gerry Conway",
+      "Tom Palmer",
+      "John Romita Sr.",
+      "Roy Thomas"
+    ]
   },
   "Strange_Tales_159_front_pmaa27": {
     "stan": true,
@@ -3545,6 +5132,11 @@
     "title": "Giant-Size Super-Villain Team-Up 1",
     "grade": "",
     "issue": 25.002,
-    "cert": "2683014001"
+    "cert": "2683014001",
+    "signers": [
+      "Larry Lieber",
+      "Roy Thomas",
+      "Ron Wilson"
+    ]
   }
 }
